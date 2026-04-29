@@ -1,0 +1,681 @@
+{
+  "generated_at": "2026-04-11",
+  "count": 75,
+  "entries": [
+    {
+      "logical_name": "0397df92-34e5-4425-8bf9-38ea65204e21_zhen_suo_phase_3_ad_sa_copywriting_v1.md",
+      "physical_basename": "0397df92-34e5-4425-8bf9-38ea65204e21_zhen_suo_phase_3_ad_sa_copywriting_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/0397df92-34e5-4425-8bf9-38ea65204e21_zhen_suo_phase_3_ad_sa_copywriting_v1.md",
+      "title": "《镇锁》Phase 3 AD 层 + SA 层完整正文式文案 v1",
+      "doc_type": "copywriting",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "1f854069-5ddb-4571-a6e7-1a3d1ac29899_d991b573-e5bb-454f-9dd4-97b5bc74c843_zhen_suo_terminal_ending_bible_v_1.md",
+      "physical_basename": "1f854069-5ddb-4571-a6e7-1a3d1ac29899_d991b573-e5bb-454f-9dd4-97b5bc74c843_zhen_suo_terminal_ending_bible_v_1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/1f854069-5ddb-4571-a6e7-1a3d1ac29899_d991b573-e5bb-454f-9dd4-97b5bc74c843_zhen_suo_terminal_ending_bible_v_1.md",
+      "title": "《镇锁》Terminal & Ending Bible v1",
+      "doc_type": "core_doc",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "22f5d17c-7cde-4aac-8ec1-9b5d9a38693d_c9464715-fa07-46bb-aed5-64379c750f8f_zhen_suo_admin_shadow_archive_ia_page_bible_v_1.md",
+      "physical_basename": "22f5d17c-7cde-4aac-8ec1-9b5d9a38693d_c9464715-fa07-46bb-aed5-64379c750f8f_zhen_suo_admin_shadow_archive_ia_page_bible_v_1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/22f5d17c-7cde-4aac-8ec1-9b5d9a38693d_c9464715-fa07-46bb-aed5-64379c750f8f_zhen_suo_admin_shadow_archive_ia_page_bible_v_1.md",
+      "title": "《镇锁》Admin & Shadow Archive IA + Page Bible v1",
+      "doc_type": "core_doc",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "2343dffb-56ef-4594-a352-d854a77c3c85_92f5c602-fd8c-40d2-bd81-915918aa45d2_zhen_suo_experience_bible_v_2.md",
+      "physical_basename": "2343dffb-56ef-4594-a352-d854a77c3c85_92f5c602-fd8c-40d2-bd81-915918aa45d2_zhen_suo_experience_bible_v_2.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/2343dffb-56ef-4594-a352-d854a77c3c85_92f5c602-fd8c-40d2-bd81-915918aa45d2_zhen_suo_experience_bible_v_2.md",
+      "title": "《镇锁》Experience Bible v2",
+      "doc_type": "core_doc",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "23ed693d-60cf-4e45-a1d1-bde1ee0423a5_zhen_suo_phase_6_polish_copywriting_v1.md",
+      "physical_basename": "23ed693d-60cf-4e45-a1d1-bde1ee0423a5_zhen_suo_phase_6_polish_copywriting_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/23ed693d-60cf-4e45-a1d1-bde1ee0423a5_zhen_suo_phase_6_polish_copywriting_v1.md",
+      "title": "《镇锁》Phase 6 补厚与抛光状态记录",
+      "doc_type": "copywriting",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "2d8933db-be21-40b6-922d-bb00991ed4d8_d1cdecbe-b13d-4d5a-a194-73b5f472afc5_zhen_suo_forum_bible_v_1_batch_2.md",
+      "physical_basename": "2d8933db-be21-40b6-922d-bb00991ed4d8_d1cdecbe-b13d-4d5a-a194-73b5f472afc5_zhen_suo_forum_bible_v_1_batch_2.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/2d8933db-be21-40b6-922d-bb00991ed4d8_d1cdecbe-b13d-4d5a-a194-73b5f472afc5_zhen_suo_forum_bible_v_1_batch_2.md",
+      "title": "《镇锁》Forum Bible v1",
+      "doc_type": "core_doc",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "34212f2d-5e6c-405d-8587-202ce00ff582_3ce27d35-21b2-4b20-9ad0-7412a2743fc2_zhen_suo_retrieval_trigger_boundary_bible_v_1.md",
+      "physical_basename": "34212f2d-5e6c-405d-8587-202ce00ff582_3ce27d35-21b2-4b20-9ad0-7412a2743fc2_zhen_suo_retrieval_trigger_boundary_bible_v_1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/34212f2d-5e6c-405d-8587-202ce00ff582_3ce27d35-21b2-4b20-9ad0-7412a2743fc2_zhen_suo_retrieval_trigger_boundary_bible_v_1.md",
+      "title": "搜索、触发与边界总 Bible（正式版）",
+      "doc_type": "core_doc",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "3777f23a-fcda-4f39-8b13-43c7da089771_zhen_suo_phase_4_oa_copywriting_v1.md",
+      "physical_basename": "3777f23a-fcda-4f39-8b13-43c7da089771_zhen_suo_phase_4_oa_copywriting_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/3777f23a-fcda-4f39-8b13-43c7da089771_zhen_suo_phase_4_oa_copywriting_v1.md",
+      "title": "镇锁 — OA 层文案 v1",
+      "doc_type": "copywriting",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "515013be-6588-49c3-8203-2399a3d21fc5_zhen_suo_phase_1_sr_copywriting_v1.md",
+      "physical_basename": "515013be-6588-49c3-8203-2399a3d21fc5_zhen_suo_phase_1_sr_copywriting_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/515013be-6588-49c3-8203-2399a3d21fc5_zhen_suo_phase_1_sr_copywriting_v1.md",
+      "title": "《镇锁》SR 层文案 · v1",
+      "doc_type": "copywriting",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "642de313-a8b5-4396-a1f7-dc76d0c3cfee_zhen_suo_phase_2_fr_full_copywriting_v1.md",
+      "physical_basename": "642de313-a8b5-4396-a1f7-dc76d0c3cfee_zhen_suo_phase_2_fr_full_copywriting_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/642de313-a8b5-4396-a1f7-dc76d0c3cfee_zhen_suo_phase_2_fr_full_copywriting_v1.md",
+      "title": "《镇锁》FR 层完整正文式文案 v1",
+      "doc_type": "copywriting",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "649c206a-7487-42ba-8511-05be6f73b966_zhen_suo_page_design_bible_v1.md",
+      "physical_basename": "649c206a-7487-42ba-8511-05be6f73b966_zhen_suo_page_design_bible_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/649c206a-7487-42ba-8511-05be6f73b966_zhen_suo_page_design_bible_v1.md",
+      "title": "《镇锁》Page Design Bible v1",
+      "doc_type": "core_doc",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "6dccc010-cdb3-4a3b-adbc-912384e2569f_zhen_suo_phase_4_tm_copywriting_v1.md",
+      "physical_basename": "6dccc010-cdb3-4a3b-adbc-912384e2569f_zhen_suo_phase_4_tm_copywriting_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/6dccc010-cdb3-4a3b-adbc-912384e2569f_zhen_suo_phase_4_tm_copywriting_v1.md",
+      "title": "《镇锁》Phase 4 — TM 层正文式文案（v1）",
+      "doc_type": "copywriting",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "7d7e1ba0-264e-4d30-8cd3-26a1199aa14f_ccb96ce4-f6fc-4a84-96c7-54afddab78c5_zhen_suo_page_bible_v_2_batch_1.md",
+      "physical_basename": "7d7e1ba0-264e-4d30-8cd3-26a1199aa14f_ccb96ce4-f6fc-4a84-96c7-54afddab78c5_zhen_suo_page_bible_v_2_batch_1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/7d7e1ba0-264e-4d30-8cd3-26a1199aa14f_ccb96ce4-f6fc-4a84-96c7-54afddab78c5_zhen_suo_page_bible_v_2_batch_1.md",
+      "title": "《镇锁》Page Bible v2",
+      "doc_type": "core_doc",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "83981b93-f396-4740-b1ee-af8df8162556_zhen_suo_daoist_visual_design_bible_v1.md",
+      "physical_basename": "83981b93-f396-4740-b1ee-af8df8162556_zhen_suo_daoist_visual_design_bible_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/83981b93-f396-4740-b1ee-af8df8162556_zhen_suo_daoist_visual_design_bible_v1.md",
+      "title": "镇锁 — 道教视觉设计规范 v1",
+      "doc_type": "core_doc",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "86ee9f65-7ea1-4866-a123-c22a51aae91d_a3eed7b1-122d-4026-ae3d-8cf178902910_meridian_terminology_checker.md",
+      "physical_basename": "86ee9f65-7ea1-4866-a123-c22a51aae91d_a3eed7b1-122d-4026-ae3d-8cf178902910_meridian_terminology_checker.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/86ee9f65-7ea1-4866-a123-c22a51aae91d_a3eed7b1-122d-4026-ae3d-8cf178902910_meridian_terminology_checker.md",
+      "title": "《镇锁》Meridian术语检查自动化工具规范",
+      "doc_type": "information_architecture",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "89788c63-e7cf-4c83-877f-655568a70009_3d9e65c9-15a2-4c1a-aa3d-49d174df8598_zhen_suo_page_bible_v_2_batch_2_forum_full.md",
+      "physical_basename": "89788c63-e7cf-4c83-877f-655568a70009_3d9e65c9-15a2-4c1a-aa3d-49d174df8598_zhen_suo_page_bible_v_2_batch_2_forum_full.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/89788c63-e7cf-4c83-877f-655568a70009_3d9e65c9-15a2-4c1a-aa3d-49d174df8598_zhen_suo_page_bible_v_2_batch_2_forum_full.md",
+      "title": "《镇锁》Page Bible v2",
+      "doc_type": "core_doc",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "95e174a8-b2d5-4d7d-9126-b426c0da1b9b_f068c5e5-3d3e-4595-ae85-78bf4a747fd3_zhen_suo_oa_bible_v_1.md",
+      "physical_basename": "95e174a8-b2d5-4d7d-9126-b426c0da1b9b_f068c5e5-3d3e-4595-ae85-78bf4a747fd3_zhen_suo_oa_bible_v_1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/95e174a8-b2d5-4d7d-9126-b426c0da1b9b_f068c5e5-3d3e-4595-ae85-78bf4a747fd3_zhen_suo_oa_bible_v_1.md",
+      "title": "《镇锁》OA Bible v1",
+      "doc_type": "core_doc",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "9795c2aa-87f7-407b-88e3-f40ca9fce3b3_zhen_suo_phase_1_cl_subpages_copywriting_v1.md",
+      "physical_basename": "9795c2aa-87f7-407b-88e3-f40ca9fce3b3_zhen_suo_phase_1_cl_subpages_copywriting_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/9795c2aa-87f7-407b-88e3-f40ca9fce3b3_zhen_suo_phase_1_cl_subpages_copywriting_v1.md",
+      "title": "《镇锁》CL 层子页面文案 · V1",
+      "doc_type": "copywriting",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "api_endpoint_definitions_v1.md",
+      "physical_basename": "api_endpoint_definitions_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/api_endpoint_definitions_v1.md",
+      "title": "API Endpoint Definitions v1.0",
+      "doc_type": "support",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "archive_document_manifest.json",
+      "physical_basename": "archive_document_manifest.json",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/archive_document_manifest.json",
+      "title": "",
+      "doc_type": "governance",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "b1e6da02-6de7-44bc-a3e3-e707f5da0389_b3b5dc98-e506-44bb-9b68-22650d3ef3a6_zhen_suo_admin_shadow_archive_bible_v_1.md",
+      "physical_basename": "b1e6da02-6de7-44bc-a3e3-e707f5da0389_b3b5dc98-e506-44bb-9b68-22650d3ef3a6_zhen_suo_admin_shadow_archive_bible_v_1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/b1e6da02-6de7-44bc-a3e3-e707f5da0389_b3b5dc98-e506-44bb-9b68-22650d3ef3a6_zhen_suo_admin_shadow_archive_bible_v_1.md",
+      "title": "《镇锁》Admin & Shadow Archive Bible v1",
+      "doc_type": "core_doc",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "ba22dcbc-f666-46ed-a0e2-1a33126ee633_233a2db7-85ea-4007-8e2e-cb5e3aed0877_zhen_suo_content_production_master_sheet_v_1.md",
+      "physical_basename": "ba22dcbc-f666-46ed-a0e2-1a33126ee633_233a2db7-85ea-4007-8e2e-cb5e3aed0877_zhen_suo_content_production_master_sheet_v_1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/ba22dcbc-f666-46ed-a0e2-1a33126ee633_233a2db7-85ea-4007-8e2e-cb5e3aed0877_zhen_suo_content_production_master_sheet_v_1.md",
+      "title": "《镇锁》Content Production Master Sheet v1",
+      "doc_type": "production_sheet",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "backup_strategy_v1.md",
+      "physical_basename": "backup_strategy_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/backup_strategy_v1.md",
+      "title": "Backup Strategy v1.0",
+      "doc_type": "support",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "c1fab5ee-29e4-4055-854b-a3902e530606_e50f6389-0fc0-409b-ac93-751248aead0d_zhen_suo_canon_bible_v_2.md",
+      "physical_basename": "c1fab5ee-29e4-4055-854b-a3902e530606_e50f6389-0fc0-409b-ac93-751248aead0d_zhen_suo_canon_bible_v_2.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/c1fab5ee-29e4-4055-854b-a3902e530606_e50f6389-0fc0-409b-ac93-751248aead0d_zhen_suo_canon_bible_v_2.md",
+      "title": "《镇锁》Canon Bible v2",
+      "doc_type": "core_doc",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "core_document_manifest.json",
+      "physical_basename": "core_document_manifest.json",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/core_document_manifest.json",
+      "title": "",
+      "doc_type": "governance",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "d2206f21-aaad-4816-b343-98a2e05a0fb7_00550237-b277-40e3-9b96-0c7ebdf94f96_zhen_suo_information_architecture_master_table_v_2_batch_2_forum.md",
+      "physical_basename": "d2206f21-aaad-4816-b343-98a2e05a0fb7_00550237-b277-40e3-9b96-0c7ebdf94f96_zhen_suo_information_architecture_master_table_v_2_batch_2_forum.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/d2206f21-aaad-4816-b343-98a2e05a0fb7_00550237-b277-40e3-9b96-0c7ebdf94f96_zhen_suo_information_architecture_master_table_v_2_batch_2_forum.md",
+      "title": "《镇锁》Information Architecture Master Table v2",
+      "doc_type": "information_architecture",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "data_flow_diagrams_v1.md",
+      "physical_basename": "data_flow_diagrams_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/data_flow_diagrams_v1.md",
+      "title": "Data Flow Diagrams v1.0",
+      "doc_type": "information_architecture",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "database_schema_v1.md",
+      "physical_basename": "database_schema_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/database_schema_v1.md",
+      "title": "Database Schema v1.0",
+      "doc_type": "support",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "document_registry_v2.csv",
+      "physical_basename": "document_registry_v2.csv",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/document_registry_v2.csv",
+      "title": "",
+      "doc_type": "governance",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "document_registry_v2.json",
+      "physical_basename": "document_registry_v2.json",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/document_registry_v2.json",
+      "title": "",
+      "doc_type": "governance",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "document_registry_v2.md",
+      "physical_basename": "document_registry_v2.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/document_registry_v2.md",
+      "title": "《镇锁》Document Registry v2",
+      "doc_type": "governance",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "eee64983-161a-4824-a32c-e3264020306d_01422bb7-e9c8-4668-92f0-683259d31bf7_zhen_suo_information_architecture_master_table_v_2_batch_1.md",
+      "physical_basename": "eee64983-161a-4824-a32c-e3264020306d_01422bb7-e9c8-4668-92f0-683259d31bf7_zhen_suo_information_architecture_master_table_v_2_batch_1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/eee64983-161a-4824-a32c-e3264020306d_01422bb7-e9c8-4668-92f0-683259d31bf7_zhen_suo_information_architecture_master_table_v_2_batch_1.md",
+      "title": "《镇锁》Information Architecture Master Table v2",
+      "doc_type": "information_architecture",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "efc8f203-2d75-430e-96a2-4f60d9d34bba_fb44d147-6253-4c20-bf5f-deda739c2adb_zhen_suo_search_result_mapping_fragment_keyword_sheet_v_1.md",
+      "physical_basename": "efc8f203-2d75-430e-96a2-4f60d9d34bba_fb44d147-6253-4c20-bf5f-deda739c2adb_zhen_suo_search_result_mapping_fragment_keyword_sheet_v_1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/efc8f203-2d75-430e-96a2-4f60d9d34bba_fb44d147-6253-4c20-bf5f-deda739c2adb_zhen_suo_search_result_mapping_fragment_keyword_sheet_v_1.md",
+      "title": "《镇锁》Search Result Mapping & Fragment Keyword Sheet v1",
+      "doc_type": "production_sheet",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "empty_state_design_v1.md",
+      "physical_basename": "empty_state_design_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/empty_state_design_v1.md",
+      "title": "Empty State Design v1.0",
+      "doc_type": "support",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "error_handling_protocol_v1.md",
+      "physical_basename": "error_handling_protocol_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/error_handling_protocol_v1.md",
+      "title": "Error Handling Protocol v1.0",
+      "doc_type": "engineering_spec",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "information_architecture_master_table_v2_batch5_terminal.md",
+      "physical_basename": "information_architecture_master_table_v2_batch5_terminal.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/information_architecture_master_table_v2_batch5_terminal.md",
+      "title": "Information Architecture Master Table v2 - Batch 5 Terminal",
+      "doc_type": "information_architecture",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "loading_state_spec_v1.md",
+      "physical_basename": "loading_state_spec_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/loading_state_spec_v1.md",
+      "title": "Loading State Specification v1.0",
+      "doc_type": "engineering_spec",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "maintenance_log_format_v1.md",
+      "physical_basename": "maintenance_log_format_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/maintenance_log_format_v1.md",
+      "title": "Maintenance Log Format v1.0",
+      "doc_type": "support",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "monitoring_metrics_v1.md",
+      "physical_basename": "monitoring_metrics_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/monitoring_metrics_v1.md",
+      "title": "Monitoring Metrics v1.0",
+      "doc_type": "support",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "progress_visualization_v1.md",
+      "physical_basename": "progress_visualization_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/progress_visualization_v1.md",
+      "title": "Progress Visualization v1.0",
+      "doc_type": "support",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "rtb_bible_supplement_v1.1.md",
+      "physical_basename": "rtb_bible_supplement_v1.1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/rtb_bible_supplement_v1.1.md",
+      "title": "《镇锁》RTB Bible 补充规范 v1.1",
+      "doc_type": "core_doc",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "search_trigger_map_v1.md",
+      "physical_basename": "search_trigger_map_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/search_trigger_map_v1.md",
+      "title": "Search Trigger Map v1.0",
+      "doc_type": "engineering_spec",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "ui_component_specification_v1.md",
+      "physical_basename": "ui_component_specification_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/ui_component_specification_v1.md",
+      "title": "UI Component Specification v1.0",
+      "doc_type": "engineering_spec",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "ui_interaction_spec_v1.md",
+      "physical_basename": "ui_interaction_spec_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/ui_interaction_spec_v1.md",
+      "title": "UI Interaction Specification v1.0",
+      "doc_type": "engineering_spec",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "zhen_suo_character_convergence_map_v1.md",
+      "physical_basename": "zhen_suo_character_convergence_map_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/zhen_suo_character_convergence_map_v1.md",
+      "title": "《镇锁》人物汇合矩阵 v1",
+      "doc_type": "governance",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "zhen_suo_defect_closure_matrix_v1.md",
+      "physical_basename": "zhen_suo_defect_closure_matrix_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/zhen_suo_defect_closure_matrix_v1.md",
+      "title": "《镇锁》缺陷闭环矩阵 v1",
+      "doc_type": "governance",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "zhen_suo_document_lint_spec_v1.md",
+      "physical_basename": "zhen_suo_document_lint_spec_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/zhen_suo_document_lint_spec_v1.md",
+      "title": "《镇锁》文档自动校验规范 v1",
+      "doc_type": "engineering_spec",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "zhen_suo_forum_routing_map_v1.md",
+      "physical_basename": "zhen_suo_forum_routing_map_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/zhen_suo_forum_routing_map_v1.md",
+      "title": "《镇锁》论坛导流与深层桥接图 v1",
+      "doc_type": "governance",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "zhen_suo_term_truth_glossary_v1.md",
+      "physical_basename": "zhen_suo_term_truth_glossary_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/zhen_suo_term_truth_glossary_v1.md",
+      "title": "《镇锁》术语真义表 v1",
+      "doc_type": "governance",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "zhen_suo_unified_gate_projection_spec_v2.md",
+      "physical_basename": "zhen_suo_unified_gate_projection_spec_v2.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/zhen_suo_unified_gate_projection_spec_v2.md",
+      "title": "《镇锁》Unified Gate, Projection & Execution Spec v2",
+      "doc_type": "engineering_spec",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "098000db-9b04-49dd-8d64-b51a84e175bb_cd96594f-a8e8-4a25-8433-9bff4b3a7edc_document_maintenance_guide.md",
+      "physical_basename": "098000db-9b04-49dd-8d64-b51a84e175bb_cd96594f-a8e8-4a25-8433-9bff4b3a7edc_document_maintenance_guide.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/098000db-9b04-49dd-8d64-b51a84e175bb_cd96594f-a8e8-4a25-8433-9bff4b3a7edc_document_maintenance_guide.md",
+      "title": "《镇锁》设计文档维护指南",
+      "doc_type": "support",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "3bcbaae5-cce3-4d84-9110-5f08dac23c17_2813b087-33a1-46d6-a5f4-a8b005791f6c_quality_monitoring_mechanism.md",
+      "physical_basename": "3bcbaae5-cce3-4d84-9110-5f08dac23c17_2813b087-33a1-46d6-a5f4-a8b005791f6c_quality_monitoring_mechanism.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/3bcbaae5-cce3-4d84-9110-5f08dac23c17_2813b087-33a1-46d6-a5f4-a8b005791f6c_quality_monitoring_mechanism.md",
+      "title": "《镇锁》质量监控机制",
+      "doc_type": "support",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "5b79ca9c-5724-48a0-acf3-24ec5dbfb456_66dd7c2d-37e8-4af5-9fbd-0c92c70e4735_zhen_suo_ending_c_feedback_mechanism_v_1.md",
+      "physical_basename": "5b79ca9c-5724-48a0-acf3-24ec5dbfb456_66dd7c2d-37e8-4af5-9fbd-0c92c70e4735_zhen_suo_ending_c_feedback_mechanism_v_1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/5b79ca9c-5724-48a0-acf3-24ec5dbfb456_66dd7c2d-37e8-4af5-9fbd-0c92c70e4735_zhen_suo_ending_c_feedback_mechanism_v_1.md",
+      "title": "《镇锁》结局C反馈机制规范 v1",
+      "doc_type": "support",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "624f8f0b-b37d-4976-87ba-e6d172a0bb5c_40e522aa-21b4-4628-be47-6fb6755233ee_zhen_suo_art_ui_request_list_v_1.md",
+      "physical_basename": "624f8f0b-b37d-4976-87ba-e6d172a0bb5c_40e522aa-21b4-4628-be47-6fb6755233ee_zhen_suo_art_ui_request_list_v_1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/624f8f0b-b37d-4976-87ba-e6d172a0bb5c_40e522aa-21b4-4628-be47-6fb6755233ee_zhen_suo_art_ui_request_list_v_1.md",
+      "title": "《镇锁》Art & UI Request List v1",
+      "doc_type": "support",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "6494bc02-5c4a-4f7a-8fc5-ce2dd813a428_2386b5d7-f35c-4ae9-9b4a-4efba24fe43c_training_system.md",
+      "physical_basename": "6494bc02-5c4a-4f7a-8fc5-ce2dd813a428_2386b5d7-f35c-4ae9-9b4a-4efba24fe43c_training_system.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/6494bc02-5c4a-4f7a-8fc5-ce2dd813a428_2386b5d7-f35c-4ae9-9b4a-4efba24fe43c_training_system.md",
+      "title": "《镇锁》培训体系",
+      "doc_type": "support",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "68dcb7f4-65e3-48e3-b967-1d7fdb6663da_8fa16b61-e6ce-45f9-bb42-15778f1b17cb_zhen_suo_record_writing_queue_v_1.md",
+      "physical_basename": "68dcb7f4-65e3-48e3-b967-1d7fdb6663da_8fa16b61-e6ce-45f9-bb42-15778f1b17cb_zhen_suo_record_writing_queue_v_1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/68dcb7f4-65e3-48e3-b967-1d7fdb6663da_8fa16b61-e6ce-45f9-bb42-15778f1b17cb_zhen_suo_record_writing_queue_v_1.md",
+      "title": "《镇锁》Record Writing Queue v1",
+      "doc_type": "support",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "6bc14ebc-caa7-4e15-bae2-b34c4f595d3b_011ca487-b75d-49e9-88f0-f9e364ddfd34_zhen_suo_tech_vertical_slice_poc_v_1.md",
+      "physical_basename": "6bc14ebc-caa7-4e15-bae2-b34c4f595d3b_011ca487-b75d-49e9-88f0-f9e364ddfd34_zhen_suo_tech_vertical_slice_poc_v_1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/6bc14ebc-caa7-4e15-bae2-b34c4f595d3b_011ca487-b75d-49e9-88f0-f9e364ddfd34_zhen_suo_tech_vertical_slice_poc_v_1.md",
+      "title": "《镇锁》Tech Vertical Slice & Trigger Engine PoC v1",
+      "doc_type": "support",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "72e23f7a-1d24-4960-9db1-ffb2b8655c98_fe6d6ee7-152f-474e-a5a4-def5ea87ea45_error_handling_mechanism.md",
+      "physical_basename": "72e23f7a-1d24-4960-9db1-ffb2b8655c98_fe6d6ee7-152f-474e-a5a4-def5ea87ea45_error_handling_mechanism.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/72e23f7a-1d24-4960-9db1-ffb2b8655c98_fe6d6ee7-152f-474e-a5a4-def5ea87ea45_error_handling_mechanism.md",
+      "title": "《镇锁》错误处理机制",
+      "doc_type": "support",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "87f40c5b-2fe0-4bee-a1d8-7c936131f543_5b8241e2-a909-490d-9646-aab01b1f81ed_page_id_change_review_process.md",
+      "physical_basename": "87f40c5b-2fe0-4bee-a1d8-7c936131f543_5b8241e2-a909-490d-9646-aab01b1f81ed_page_id_change_review_process.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/87f40c5b-2fe0-4bee-a1d8-7c936131f543_5b8241e2-a909-490d-9646-aab01b1f81ed_page_id_change_review_process.md",
+      "title": "《镇锁》Page ID 与 Visible Label 变更审查流程",
+      "doc_type": "support",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "aa910ec2-58e7-4167-8ff7-5620f9ad0737_zhen_suo_sr_sorting_rules_v1.md",
+      "physical_basename": "aa910ec2-58e7-4167-8ff7-5620f9ad0737_zhen_suo_sr_sorting_rules_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/aa910ec2-58e7-4167-8ff7-5620f9ad0737_zhen_suo_sr_sorting_rules_v1.md",
+      "title": "《镇锁》SR 层搜索结果排序规则 v1",
+      "doc_type": "support",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "animation_timeline_v1.md",
+      "physical_basename": "animation_timeline_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/animation_timeline_v1.md",
+      "title": "Animation Timeline v1.0",
+      "doc_type": "support",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "c1cbdb4b-6944-4c30-9859-83bac27d048e_0342da97-1e40-4a7c-a71c-793fe78292a9_zhen_suo_shadow_archive_evidence_packet_design_guide_v_1.md",
+      "physical_basename": "c1cbdb4b-6944-4c30-9859-83bac27d048e_0342da97-1e40-4a7c-a71c-793fe78292a9_zhen_suo_shadow_archive_evidence_packet_design_guide_v_1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/c1cbdb4b-6944-4c30-9859-83bac27d048e_0342da97-1e40-4a7c-a71c-793fe78292a9_zhen_suo_shadow_archive_evidence_packet_design_guide_v_1.md",
+      "title": "《镇锁》Shadow Archive & Evidence Packet Design Guide v1",
+      "doc_type": "support",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "c7b1b11a-c75b-49b3-8aaa-a8c0a771571f_cf6bc525-68ec-4b80-acfa-ef0a6cd8837e_zhen_suo_id_system_mapping_guide.md",
+      "physical_basename": "c7b1b11a-c75b-49b3-8aaa-a8c0a771571f_cf6bc525-68ec-4b80-acfa-ef0a6cd8837e_zhen_suo_id_system_mapping_guide.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/c7b1b11a-c75b-49b3-8aaa-a8c0a771571f_cf6bc525-68ec-4b80-acfa-ef0a6cd8837e_zhen_suo_id_system_mapping_guide.md",
+      "title": "《镇锁》编号系统映射指南 v2",
+      "doc_type": "support",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "cl_arch_rsp_phx_01_body.md",
+      "physical_basename": "cl_arch_rsp_phx_01_body.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/cl_arch_rsp_phx_01_body.md",
+      "title": "CL-ARCH-RSP-PHX-01 | 查询结果 · PHX-ALPHA(凤凰)",
+      "doc_type": "support",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "dc5d144b-ea08-42a9-91ef-cdeaadeae6b9_zhen_suo_sys_feedback_templates_v1.md",
+      "physical_basename": "dc5d144b-ea08-42a9-91ef-cdeaadeae6b9_zhen_suo_sys_feedback_templates_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/dc5d144b-ea08-42a9-91ef-cdeaadeae6b9_zhen_suo_sys_feedback_templates_v1.md",
+      "title": "《镇锁》SYS 层系统反馈文案模板 v1",
+      "doc_type": "support",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "deployment_checklist_v1.md",
+      "physical_basename": "deployment_checklist_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/deployment_checklist_v1.md",
+      "title": "Deployment Checklist v1.0",
+      "doc_type": "support",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "e08c128c-3037-47d0-b81b-f695ab67003f_189313b6-e2c9-4299-bd98-7ce3d94e3050_page_id_visible_label_ssot.md",
+      "physical_basename": "e08c128c-3037-47d0-b81b-f695ab67003f_189313b6-e2c9-4299-bd98-7ce3d94e3050_page_id_visible_label_ssot.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/e08c128c-3037-47d0-b81b-f695ab67003f_189313b6-e2c9-4299-bd98-7ce3d94e3050_page_id_visible_label_ssot.md",
+      "title": "《镇锁》Page ID 与 Visible Label 单一数据源 (SSOT)",
+      "doc_type": "support",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "fbb86928-e248-45bf-842e-e622d2cc8a51_65bb7da6-5e1b-4aaa-a9bc-454819cad253_document_changelog_template.md",
+      "physical_basename": "fbb86928-e248-45bf-842e-e622d2cc8a51_65bb7da6-5e1b-4aaa-a9bc-454819cad253_document_changelog_template.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/fbb86928-e248-45bf-842e-e622d2cc8a51_65bb7da6-5e1b-4aaa-a9bc-454819cad253_document_changelog_template.md",
+      "title": "文档变更日志模板",
+      "doc_type": "support",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "fragment_collection_chain_v1.md",
+      "physical_basename": "fragment_collection_chain_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/fragment_collection_chain_v1.md",
+      "title": "Fragment Collection Chain v1.0",
+      "doc_type": "support",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "mobile_adaptation_guide_v1.md",
+      "physical_basename": "mobile_adaptation_guide_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/mobile_adaptation_guide_v1.md",
+      "title": "Mobile Adaptation Guide v1.0",
+      "doc_type": "support",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "phx_dual_channel_mechanism_v1.md",
+      "physical_basename": "phx_dual_channel_mechanism_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/phx_dual_channel_mechanism_v1.md",
+      "title": "PHX Dual-Channel Mechanism Specification v1.0",
+      "doc_type": "support",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "sa_readme_01_body.md",
+      "physical_basename": "sa_readme_01_body.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/sa_readme_01_body.md",
+      "title": "SA-README-01 | README · 留给后来的人",
+      "doc_type": "support",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "search_trigger_lexicon_boundary_v1.md",
+      "physical_basename": "search_trigger_lexicon_boundary_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/search_trigger_lexicon_boundary_v1.md",
+      "title": "Search Trigger Lexicon & Boundary Specification v1.0",
+      "doc_type": "support",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "zhen_suo_universal_document_review_system_v3.md",
+      "physical_basename": "zhen_suo_universal_document_review_system_v3.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/zhen_suo_universal_document_review_system_v3.md",
+      "title": "《镇锁》ARG 全域文档审查专家系统 v3.0",
+      "doc_type": "support",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "zhen_suo_universal_document_review_system_v4_realistic.md",
+      "physical_basename": "zhen_suo_universal_document_review_system_v4_realistic.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/zhen_suo_universal_document_review_system_v4_realistic.md",
+      "title": "《镇锁》ARG全域文档审查专家系统 v4.0 (Reality-Aligned Edition)",
+      "doc_type": "support",
+      "lifecycle": "active",
+      "status": "present"
+    }
+  ]
+}

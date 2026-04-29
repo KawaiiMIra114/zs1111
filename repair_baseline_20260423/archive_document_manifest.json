@@ -1,0 +1,411 @@
+{
+  "generated_at": "2026-04-11",
+  "count": 45,
+  "entries": [
+    {
+      "logical_name": "047b1317-f457-4901-89c1-f9dd0262de30_zhen_suo_full_chain_validation_report_v1.md",
+      "physical_basename": "047b1317-f457-4901-89c1-f9dd0262de30_zhen_suo_full_chain_validation_report_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/047b1317-f457-4901-89c1-f9dd0262de30_zhen_suo_full_chain_validation_report_v1.md",
+      "title": "《镇锁》全链路思维链验证报告 v1",
+      "doc_type": "support",
+      "lifecycle": "archive_support",
+      "status": "present"
+    },
+    {
+      "logical_name": "055d7e73-5e3f-4512-89fe-0c17032c7b60_d0d0f619-9ad5-45f9-9be3-2cde4ccc476b_screenshot_4.png",
+      "physical_basename": "055d7e73-5e3f-4512-89fe-0c17032c7b60_d0d0f619-9ad5-45f9-9be3-2cde4ccc476b_screenshot_4.png",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/055d7e73-5e3f-4512-89fe-0c17032c7b60_d0d0f619-9ad5-45f9-9be3-2cde4ccc476b_screenshot_4.png",
+      "title": "",
+      "doc_type": "support",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "06e5d362-00e5-40af-b84c-6db097f5f293_bd0dfcde-0a32-4ad3-b4d6-0133c453334b_screenshot_2.png",
+      "physical_basename": "06e5d362-00e5-40af-b84c-6db097f5f293_bd0dfcde-0a32-4ad3-b4d6-0133c453334b_screenshot_2.png",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/06e5d362-00e5-40af-b84c-6db097f5f293_bd0dfcde-0a32-4ad3-b4d6-0133c453334b_screenshot_2.png",
+      "title": "",
+      "doc_type": "support",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "0f3969f5-72eb-4250-9357-b4667214018e_cross_review_agent3_cross_reference_integrity.md",
+      "physical_basename": "0f3969f5-72eb-4250-9357-b4667214018e_cross_review_agent3_cross_reference_integrity.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/0f3969f5-72eb-4250-9357-b4667214018e_cross_review_agent3_cross_reference_integrity.md",
+      "title": "第四轮交叉审查 — Agent 3：交叉引用完整性审查报告",
+      "doc_type": "support",
+      "lifecycle": "archive_support",
+      "status": "present"
+    },
+    {
+      "logical_name": "14f54f8a-6dca-4b6a-b6de-3d44346a139b_zhen_suo_document_audit_and_fix_plan_v1.docx",
+      "physical_basename": "14f54f8a-6dca-4b6a-b6de-3d44346a139b_zhen_suo_document_audit_and_fix_plan_v1.docx",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/14f54f8a-6dca-4b6a-b6de-3d44346a139b_zhen_suo_document_audit_and_fix_plan_v1.docx",
+      "title": "",
+      "doc_type": "support",
+      "lifecycle": "archive_support",
+      "status": "present"
+    },
+    {
+      "logical_name": "1af85778-de83-4d9e-ad3a-5cd4f7438de3_zhen_suo_daoist_visual_design_plan.md",
+      "physical_basename": "1af85778-de83-4d9e-ad3a-5cd4f7438de3_zhen_suo_daoist_visual_design_plan.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/1af85778-de83-4d9e-ad3a-5cd4f7438de3_zhen_suo_daoist_visual_design_plan.md",
+      "title": "《镇锁》道教视觉设计规范 · 制定计划",
+      "doc_type": "support",
+      "lifecycle": "archive_support",
+      "status": "present"
+    },
+    {
+      "logical_name": "1f7bd33c-fbd3-453c-881a-dde79152a07b_b7c58ea1-64cb-406b-b742-75d55d69f4c4_screenshot_3.png",
+      "physical_basename": "1f7bd33c-fbd3-453c-881a-dde79152a07b_b7c58ea1-64cb-406b-b742-75d55d69f4c4_screenshot_3.png",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/1f7bd33c-fbd3-453c-881a-dde79152a07b_b7c58ea1-64cb-406b-b742-75d55d69f4c4_screenshot_3.png",
+      "title": "",
+      "doc_type": "support",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "24b6256f-4a86-40e5-91b3-3ea1c39c6ab3_zhen_suo_fourth_audit_plan.md",
+      "physical_basename": "24b6256f-4a86-40e5-91b3-3ea1c39c6ab3_zhen_suo_fourth_audit_plan.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/24b6256f-4a86-40e5-91b3-3ea1c39c6ab3_zhen_suo_fourth_audit_plan.md",
+      "title": "《镇锁》第四轮交叉审查计划",
+      "doc_type": "support",
+      "lifecycle": "archive_support",
+      "status": "present"
+    },
+    {
+      "logical_name": "2aa99087-18b0-4a41-9673-9db4a72e7b23_dsk_restructure_plan.md",
+      "physical_basename": "2aa99087-18b0-4a41-9673-9db4a72e7b23_dsk_restructure_plan.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/2aa99087-18b0-4a41-9673-9db4a72e7b23_dsk_restructure_plan.md",
+      "title": "《镇锁》DSK 层重构计划",
+      "doc_type": "support",
+      "lifecycle": "archive_support",
+      "status": "present"
+    },
+    {
+      "logical_name": "2d736bd6-9553-4667-a7af-7dde49a40513_zhen_suo_fix_plan_game_flow_reference_comparison.docx",
+      "physical_basename": "2d736bd6-9553-4667-a7af-7dde49a40513_zhen_suo_fix_plan_game_flow_reference_comparison.docx",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/2d736bd6-9553-4667-a7af-7dde49a40513_zhen_suo_fix_plan_game_flow_reference_comparison.docx",
+      "title": "",
+      "doc_type": "support",
+      "lifecycle": "archive_support",
+      "status": "present"
+    },
+    {
+      "logical_name": "2e5b081c-299e-44b6-85b2-d4ad1364f78f_zhen_suo_round4_audit_agent1_report.md",
+      "physical_basename": "2e5b081c-299e-44b6-85b2-d4ad1364f78f_zhen_suo_round4_audit_agent1_report.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/2e5b081c-299e-44b6-85b2-d4ad1364f78f_zhen_suo_round4_audit_agent1_report.md",
+      "title": "第四轮交叉审查 — Agent 1 报告",
+      "doc_type": "support",
+      "lifecycle": "archive_support",
+      "status": "present"
+    },
+    {
+      "logical_name": "300ca6e2-7815-4eec-99ab-6976c2301d56_4ac60598-23cf-4665-9fab-c833ec197f45_zhen_suo_search_lexicon_bible_v_1.DEPRECATED.md",
+      "physical_basename": "300ca6e2-7815-4eec-99ab-6976c2301d56_4ac60598-23cf-4665-9fab-c833ec197f45_zhen_suo_search_lexicon_bible_v_1.DEPRECATED.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/300ca6e2-7815-4eec-99ab-6976c2301d56_4ac60598-23cf-4665-9fab-c833ec197f45_zhen_suo_search_lexicon_bible_v_1.DEPRECATED.md",
+      "title": "《镇锁》Search Lexicon Bible v1 ~~（历史稿）~~",
+      "doc_type": "core_doc",
+      "lifecycle": "deprecated",
+      "status": "present"
+    },
+    {
+      "logical_name": "42d03ed3-d41a-4ae4-af21-9d3f6ab8e24d_zhen_suo_github_push_plan.md",
+      "physical_basename": "42d03ed3-d41a-4ae4-af21-9d3f6ab8e24d_zhen_suo_github_push_plan.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/42d03ed3-d41a-4ae4-af21-9d3f6ab8e24d_zhen_suo_github_push_plan.md",
+      "title": "推送《镇锁》文档到 GitHub 仓库计划",
+      "doc_type": "support",
+      "lifecycle": "archive_support",
+      "status": "present"
+    },
+    {
+      "logical_name": "44eb8be5-7bfa-4d41-ab5c-98cbecbaef8f_eec4ed5a-3ef2-4f62-912f-3cb895e517f0_screenshot_1.png",
+      "physical_basename": "44eb8be5-7bfa-4d41-ab5c-98cbecbaef8f_eec4ed5a-3ef2-4f62-912f-3cb895e517f0_screenshot_1.png",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/44eb8be5-7bfa-4d41-ab5c-98cbecbaef8f_eec4ed5a-3ef2-4f62-912f-3cb895e517f0_screenshot_1.png",
+      "title": "",
+      "doc_type": "support",
+      "lifecycle": "active",
+      "status": "present"
+    },
+    {
+      "logical_name": "47a48abb-3cff-48b7-8f5a-60cfbae78c01_4a9a6fd8-ab03-45c3-8a13-072543b9b7b3_zhen_suo_phase_3_copywriting_v_1.md.DEPRECATED",
+      "physical_basename": "47a48abb-3cff-48b7-8f5a-60cfbae78c01_4a9a6fd8-ab03-45c3-8a13-072543b9b7b3_zhen_suo_phase_3_copywriting_v_1.md.DEPRECATED",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/47a48abb-3cff-48b7-8f5a-60cfbae78c01_4a9a6fd8-ab03-45c3-8a13-072543b9b7b3_zhen_suo_phase_3_copywriting_v_1.md.DEPRECATED",
+      "title": "《镇锁》Phase 3 Copywriting v1",
+      "doc_type": "copywriting",
+      "lifecycle": "deprecated",
+      "status": "present"
+    },
+    {
+      "logical_name": "4f874abe-db37-40bc-aa66-2d3101da8918_zhen_suo_fourth_audit_report_and_fix_plan.md",
+      "physical_basename": "4f874abe-db37-40bc-aa66-2d3101da8918_zhen_suo_fourth_audit_report_and_fix_plan.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/4f874abe-db37-40bc-aa66-2d3101da8918_zhen_suo_fourth_audit_report_and_fix_plan.md",
+      "title": "《镇锁》第四轮交叉审查 · 汇总报告与修复计划",
+      "doc_type": "support",
+      "lifecycle": "archive_support",
+      "status": "present"
+    },
+    {
+      "logical_name": "65f4e7e9-0b90-4199-b6b1-7c3591c7101b_zhen_suo_game_development_plan.md",
+      "physical_basename": "65f4e7e9-0b90-4199-b6b1-7c3591c7101b_zhen_suo_game_development_plan.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/65f4e7e9-0b90-4199-b6b1-7c3591c7101b_zhen_suo_game_development_plan.md",
+      "title": "《镇锁》全量实现开发计划",
+      "doc_type": "support",
+      "lifecycle": "archive_support",
+      "status": "present"
+    },
+    {
+      "logical_name": "7f4042a3-1fcc-4d57-9922-5a878ab4f189_zhen_suo_optimization_fix_plan.md",
+      "physical_basename": "7f4042a3-1fcc-4d57-9922-5a878ab4f189_zhen_suo_optimization_fix_plan.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/7f4042a3-1fcc-4d57-9922-5a878ab4f189_zhen_suo_optimization_fix_plan.md",
+      "title": "《镇锁》优化建议 · 全部修复计划",
+      "doc_type": "support",
+      "lifecycle": "archive_support",
+      "status": "present"
+    },
+    {
+      "logical_name": "94dcd2d4-91b2-4759-89cf-34bb0cadf3f2_zhen_suo_third_audit_analysis.md",
+      "physical_basename": "94dcd2d4-91b2-4759-89cf-34bb0cadf3f2_zhen_suo_third_audit_analysis.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/94dcd2d4-91b2-4759-89cf-34bb0cadf3f2_zhen_suo_third_audit_analysis.md",
+      "title": "《镇锁》第三轮全面审查 · 分析报告与修复计划",
+      "doc_type": "support",
+      "lifecycle": "archive_support",
+      "status": "present"
+    },
+    {
+      "logical_name": "a4e45d22-63a4-405f-991f-37230cca7cd3_zhen_suo_document_completion_plan.md",
+      "physical_basename": "a4e45d22-63a4-405f-991f-37230cca7cd3_zhen_suo_document_completion_plan.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/a4e45d22-63a4-405f-991f-37230cca7cd3_zhen_suo_document_completion_plan.md",
+      "title": "《镇锁》文档完善计划",
+      "doc_type": "support",
+      "lifecycle": "archive_support",
+      "status": "present"
+    },
+    {
+      "logical_name": "a9685de6-9d88-4102-bc78-7637b4dcd8a4_cd4a55a5-e3d8-44e3-b393-51de35f7faab_zhensuo-Unified-Correction-&-Integration-Patch-v1.md",
+      "physical_basename": "a9685de6-9d88-4102-bc78-7637b4dcd8a4_cd4a55a5-e3d8-44e3-b393-51de35f7faab_zhensuo-Unified-Correction-&-Integration-Patch-v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/a9685de6-9d88-4102-bc78-7637b4dcd8a4_cd4a55a5-e3d8-44e3-b393-51de35f7faab_zhensuo-Unified-Correction-&-Integration-Patch-v1.md",
+      "title": "《镇锁》Unified Correction & Integration Patch v1",
+      "doc_type": "support",
+      "lifecycle": "legacy_frozen",
+      "status": "present"
+    },
+    {
+      "logical_name": "active_document_registry_v1.md",
+      "physical_basename": "active_document_registry_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/active_document_registry_v1.md",
+      "title": "《镇锁》项目现役文档清单 v1.0",
+      "doc_type": "governance",
+      "lifecycle": "legacy_frozen",
+      "status": "present"
+    },
+    {
+      "logical_name": "active_document_registry_validation_report_v1.md",
+      "physical_basename": "active_document_registry_validation_report_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/active_document_registry_validation_report_v1.md",
+      "title": "《镇锁》active_document_registry_v1 验证报告 v1",
+      "doc_type": "governance",
+      "lifecycle": "archive_support",
+      "status": "present"
+    },
+    {
+      "logical_name": "audit_prompt_optimized_v2.md",
+      "physical_basename": "audit_prompt_optimized_v2.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/audit_prompt_optimized_v2.md",
+      "title": "《镇锁》ARG 文案审查专家系统 v2.0",
+      "doc_type": "support",
+      "lifecycle": "archive_support",
+      "status": "present"
+    },
+    {
+      "logical_name": "bd802e7e-e1f5-4dc1-81fd-c21bda942007_fac9aac8-97b0-495c-b969-fc58acdb05f8_zhen_suo_phase_4_copywriting_v_1.md.DEPRECATED",
+      "physical_basename": "bd802e7e-e1f5-4dc1-81fd-c21bda942007_fac9aac8-97b0-495c-b969-fc58acdb05f8_zhen_suo_phase_4_copywriting_v_1.md.DEPRECATED",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/bd802e7e-e1f5-4dc1-81fd-c21bda942007_fac9aac8-97b0-495c-b969-fc58acdb05f8_zhen_suo_phase_4_copywriting_v_1.md.DEPRECATED",
+      "title": "《镇锁》Phase 4 Copywriting v1",
+      "doc_type": "copywriting",
+      "lifecycle": "deprecated",
+      "status": "present"
+    },
+    {
+      "logical_name": "bdeb06b0-a5a1-4d40-bcd2-95c138da8c2b_zhen_suo_gate_logic_specification_v1.md",
+      "physical_basename": "bdeb06b0-a5a1-4d40-bcd2-95c138da8c2b_zhen_suo_gate_logic_specification_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/bdeb06b0-a5a1-4d40-bcd2-95c138da8c2b_zhen_suo_gate_logic_specification_v1.md",
+      "title": "《镇锁》精度门/阶段门判定逻辑规范 v1",
+      "doc_type": "engineering_spec",
+      "lifecycle": "legacy_frozen",
+      "status": "present"
+    },
+    {
+      "logical_name": "c03b1ac4-68e8-41c8-aa81-b1289d3925ad_zhen_suo_defect_fix_plan.md",
+      "physical_basename": "c03b1ac4-68e8-41c8-aa81-b1289d3925ad_zhen_suo_defect_fix_plan.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/c03b1ac4-68e8-41c8-aa81-b1289d3925ad_zhen_suo_defect_fix_plan.md",
+      "title": "《镇锁》缺陷修复计划",
+      "doc_type": "support",
+      "lifecycle": "archive_support",
+      "status": "present"
+    },
+    {
+      "logical_name": "comprehensive_3phase_audit_report_v1.md",
+      "physical_basename": "comprehensive_3phase_audit_report_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/comprehensive_3phase_audit_report_v1.md",
+      "title": "镇锁 62 份设计文档综合审计报告（三阶段）",
+      "doc_type": "support",
+      "lifecycle": "archive_support",
+      "status": "present"
+    },
+    {
+      "logical_name": "comprehensive_fix_plan_v2.md",
+      "physical_basename": "comprehensive_fix_plan_v2.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/comprehensive_fix_plan_v2.md",
+      "title": "《镇锁》综合修复计划 v2.0",
+      "doc_type": "support",
+      "lifecycle": "archive_support",
+      "status": "present"
+    },
+    {
+      "logical_name": "comprehensive_reaudit_report_post_fix_v1.md",
+      "physical_basename": "comprehensive_reaudit_report_post_fix_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/comprehensive_reaudit_report_post_fix_v1.md",
+      "title": "镇锁 修复后复审计报告 v1",
+      "doc_type": "support",
+      "lifecycle": "archive_support",
+      "status": "present"
+    },
+    {
+      "logical_name": "d2374c72-8f08-4204-ac3b-4d2c2feb93e8_bd62368c-7923-42a1-9db6-33f436926dc8_zhen_suo_phase_5_copywriting_v_1.md.DEPRECATED",
+      "physical_basename": "d2374c72-8f08-4204-ac3b-4d2c2feb93e8_bd62368c-7923-42a1-9db6-33f436926dc8_zhen_suo_phase_5_copywriting_v_1.md.DEPRECATED",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/d2374c72-8f08-4204-ac3b-4d2c2feb93e8_bd62368c-7923-42a1-9db6-33f436926dc8_zhen_suo_phase_5_copywriting_v_1.md.DEPRECATED",
+      "title": "《镇锁》Phase 5 Copywriting v1",
+      "doc_type": "copywriting",
+      "lifecycle": "deprecated",
+      "status": "present"
+    },
+    {
+      "logical_name": "d984a722-df7c-47ff-803d-608b6728c719_zhen_suo_second_audit_fix_plan.md",
+      "physical_basename": "d984a722-df7c-47ff-803d-608b6728c719_zhen_suo_second_audit_fix_plan.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/d984a722-df7c-47ff-803d-608b6728c719_zhen_suo_second_audit_fix_plan.md",
+      "title": "《镇锁》第二轮审查 · 全部修复计划",
+      "doc_type": "support",
+      "lifecycle": "archive_support",
+      "status": "present"
+    },
+    {
+      "logical_name": "ddd94a28-a26a-4faf-a01d-73e7853d1c93_zhen_suo_cross_validation_report.md",
+      "physical_basename": "ddd94a28-a26a-4faf-a01d-73e7853d1c93_zhen_suo_cross_validation_report.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/ddd94a28-a26a-4faf-a01d-73e7853d1c93_zhen_suo_cross_validation_report.md",
+      "title": "《镇锁》设计文档全面交叉验证报告",
+      "doc_type": "support",
+      "lifecycle": "archive_support",
+      "status": "present"
+    },
+    {
+      "logical_name": "deep_thinking_chain_audit_report_part1.md",
+      "physical_basename": "deep_thinking_chain_audit_report_part1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/deep_thinking_chain_audit_report_part1.md",
+      "title": "《镇锁》62份设计文档综合审计报告(深度思维链版)",
+      "doc_type": "support",
+      "lifecycle": "archive_support",
+      "status": "present"
+    },
+    {
+      "logical_name": "deep_thinking_chain_audit_report_part2.md",
+      "physical_basename": "deep_thinking_chain_audit_report_part2.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/deep_thinking_chain_audit_report_part2.md",
+      "title": "第三阶段:缺陷诊断与修复优先级",
+      "doc_type": "support",
+      "lifecycle": "archive_support",
+      "status": "present"
+    },
+    {
+      "logical_name": "fd7e9c84-da7c-42fd-bf84-95b00f7b3693_00924565-1d1f-4d33-942d-6c71bf08d178_zhen_suo_phase_2_copywriting_v_1.md.DEPRECATED",
+      "physical_basename": "fd7e9c84-da7c-42fd-bf84-95b00f7b3693_00924565-1d1f-4d33-942d-6c71bf08d178_zhen_suo_phase_2_copywriting_v_1.md.DEPRECATED",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/fd7e9c84-da7c-42fd-bf84-95b00f7b3693_00924565-1d1f-4d33-942d-6c71bf08d178_zhen_suo_phase_2_copywriting_v_1.md.DEPRECATED",
+      "title": "《镇锁》Phase 2 Copywriting v1",
+      "doc_type": "copywriting",
+      "lifecycle": "deprecated",
+      "status": "present"
+    },
+    {
+      "logical_name": "ffac684c-79a6-4b79-a533-af78c7a9586a_5f4daad9-20ff-4d17-8928-af88ddee8018_zhen_suo_phase_1_copywriting_v_1.md.DEPRECATED",
+      "physical_basename": "ffac684c-79a6-4b79-a533-af78c7a9586a_5f4daad9-20ff-4d17-8928-af88ddee8018_zhen_suo_phase_1_copywriting_v_1.md.DEPRECATED",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/ffac684c-79a6-4b79-a533-af78c7a9586a_5f4daad9-20ff-4d17-8928-af88ddee8018_zhen_suo_phase_1_copywriting_v_1.md.DEPRECATED",
+      "title": "《镇锁》Phase 1 Copywriting v1",
+      "doc_type": "copywriting",
+      "lifecycle": "deprecated",
+      "status": "present"
+    },
+    {
+      "logical_name": "final_audit_report_v2.md",
+      "physical_basename": "final_audit_report_v2.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/final_audit_report_v2.md",
+      "title": "《镇锁》综合审计报告 - 最终审查 v2.0",
+      "doc_type": "support",
+      "lifecycle": "archive_support",
+      "status": "present"
+    },
+    {
+      "logical_name": "gate_logic_spec_v1.md",
+      "physical_basename": "gate_logic_spec_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/gate_logic_spec_v1.md",
+      "title": "Gate Logic Specification v1.0",
+      "doc_type": "engineering_spec",
+      "lifecycle": "legacy_frozen",
+      "status": "present"
+    },
+    {
+      "logical_name": "performance_degradation_plan_v1.md",
+      "physical_basename": "performance_degradation_plan_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/performance_degradation_plan_v1.md",
+      "title": "Performance Degradation Plan v1.0",
+      "doc_type": "support",
+      "lifecycle": "archive_support",
+      "status": "present"
+    },
+    {
+      "logical_name": "phase_4_oa_supplement_b2_dnr.md",
+      "physical_basename": "phase_4_oa_supplement_b2_dnr.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/phase_4_oa_supplement_b2_dnr.md",
+      "title": "《镇锁》Phase 4 OA层补充文案 - B2与DNR真相页",
+      "doc_type": "support",
+      "lifecycle": "legacy_frozen",
+      "status": "present"
+    },
+    {
+      "logical_name": "zhen_suo_audit_report_part1.md",
+      "physical_basename": "zhen_suo_audit_report_part1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/zhen_suo_audit_report_part1.md",
+      "title": "《镇锁》ARG 全域文档审查报告 v3.0",
+      "doc_type": "support",
+      "lifecycle": "archive_support",
+      "status": "present"
+    },
+    {
+      "logical_name": "zhen_suo_audit_report_part2.md",
+      "physical_basename": "zhen_suo_audit_report_part2.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/zhen_suo_audit_report_part2.md",
+      "title": "【P1-体验严重级】#004",
+      "doc_type": "support",
+      "lifecycle": "archive_support",
+      "status": "present"
+    },
+    {
+      "logical_name": "zhen_suo_audit_report_part3.md",
+      "physical_basename": "zhen_suo_audit_report_part3.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/zhen_suo_audit_report_part3.md",
+      "title": "D. P2/P3问题汇总",
+      "doc_type": "support",
+      "lifecycle": "archive_support",
+      "status": "present"
+    },
+    {
+      "logical_name": "zhen_suo_defect_fix_report_v1.md",
+      "physical_basename": "zhen_suo_defect_fix_report_v1.md",
+      "physical_path": "/mnt/d/axm/ds3/zsv2/zs1111/uploads/zhen_suo_defect_fix_report_v1.md",
+      "title": "《镇锁》ARG 文案缺陷修复报告 v1.0",
+      "doc_type": "support",
+      "lifecycle": "archive_support",
+      "status": "present"
+    }
+  ]
+}
