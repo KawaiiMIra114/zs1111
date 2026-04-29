@@ -14,7 +14,7 @@
 
 **核心原则**:
 1. **模糊容错**: 支持拼音首字母、常见错别字、繁简体混用
-2. **层级隔离**: 不同层级的相同关键词返回不同结果集
+2. **层级隔离**: 不同层级的相同关键词返回不同匹配对象；多结果列表仅限 RTB 批准的 result cluster
 3. **渐进揭露**: 部分关键词需满足前置条件才返回完整结果
 4. **反作弊保护**: 禁止通过正则穷举所有可能组合
 
@@ -40,26 +40,19 @@ Content-Type: application/json
 
 ```json
 {
-  "results": [
-    {
-      "page_id": "CL-ARCH-RSP-PHX-01",
-      "visible_label": "档案回复 · 凤凰身份查询",
-      "layer": "CL",
-      "match_type": "exact",     // exact | fuzzy | hidden
-      "confidence": 0.95,        // 匹配置信度 0-1
-      "preview_text": "[已编辑] 关于您查询的'凤凰'项目...",
-      "requires_condition": false,
-      "condition_description": null
-    }
-  ],
-  "total_count": 1,
-  "search_metadata": {
-    "query_normalized": "凤凰",
-    "layer_filter_applied": true,
-    "hidden_results_count": 2  // 未满足条件而被隐藏的結果数
+  "matchedPageId": "CL-ARCH-RSP-PHX-01",
+  "visibleLabel": "查询结果 · PHX-ALPHA（凤凰）",
+  "projectionLevel": "PUBLIC",
+  "feedbackCode": "SEARCH_MATCH_PUBLIC",
+  "match": {
+    "queryNormalized": "凤凰",
+    "matchType": "exact",
+    "confidence": 0.95
   }
 }
 ```
+
+默认搜索响应必须是单一 canonical record，不返回 `total_count`、`hidden_results_count` 或任何会泄露受限页面存在性的计数。只有 RTB Bible 显式批准的 result cluster 才允许返回列表结构，且必须使用 `clusterId`、`primaryPageId`、`relatedPageIds` 与 `feedbackCode` 标注。
 
 ---
 
@@ -83,9 +76,12 @@ Content-Type: application/json
 ```javascript
 // 前端搜索逻辑伪代码
 if (normalizeQuery(query).includes('3楼') || normalizeQuery(query).includes('三楼')) {
-  results.push({
-    page_id: 'CL-ARCH-RSP-PHX-01',
-    match_type: 'exact',
+  return buildSingleSearchResponse({
+    matchedPageId: 'CL-ARCH-RSP-PHX-01',
+    visibleLabel: getFullVisibleLabel('CL-ARCH-RSP-PHX-01'),
+    projectionLevel: 'PUBLIC',
+    feedbackCode: 'SEARCH_MATCH_PUBLIC',
+    matchType: 'exact',
     confidence: 1.0
   });
 }
@@ -128,8 +124,10 @@ if (normalizeQuery(query).includes('3楼') || normalizeQuery(query).includes('�
 // 禁止直接搜索"B2专区"到达OA-B2-01
 if (query === 'B2专区' && !playerState.flags.includes('unlocked_from_oa_hub')) {
   return {
-    results: [],
-    message: "未找到相关内容"
+    matchedPageId: null,
+    visibleLabel: null,
+    projectionLevel: "PUBLIC",
+    feedbackCode: "ERR-NO-HIT"
   };
 }
 ```
@@ -183,22 +181,22 @@ function getSearchResultForSoftGate(pageId, playerState) {
 
     if (!isUnlocked) {
       return {
-        page_id: pageId,
-        visible_label: '[受限] B2专区档案',
-        preview_text: '████████████████ 投影边界溢出...',
-        requires_condition: true,
-        // ⚠️ 修复 P2-009：移除“需要更完整对象语境”等违规话术，改用结构性描述
-        condition_description: '当前仅形成受限投影，建议补充对象语境'
+        matchedPageId: pageId,
+        visibleLabel: getFullVisibleLabel(pageId),
+        projectionLevel: 'RESTRICTED',
+        feedbackCode: 'ERR-BLOCKED-CONTEXT',
+        previewText: '████████████████ 投影边界溢出...'
       };
     }
   }
 
   // 正常返回完整结果
   return {
-    page_id: pageId,
-    visible_label: getFullVisibleLabel(pageId),
-    preview_text: getPreviewText(pageId),
-    requires_condition: false
+    matchedPageId: pageId,
+    visibleLabel: getFullVisibleLabel(pageId),
+    projectionLevel: getProjectionLevel(pageId),
+    feedbackCode: 'SEARCH_MATCH_PUBLIC',
+    previewText: getPreviewText(pageId)
   };
 }
 ```
@@ -260,8 +258,8 @@ function isFuzzyMatch(query, target) {
 
 | 指标 | 目标值 | 降级方案 |
 |------|-------|---------|
-| P95延迟 | < 200ms | 返回缓存结果 |
-| P99延迟 | < 500ms | 仅返回前3条结果 |
+| P95延迟 | < 200ms | 返回缓存响应 |
+| P99延迟 | < 500ms | 返回 canonical record，延迟加载 RTB 批准的 result cluster |
 | 冷启动 | < 1s | 显示骨架屏 |
 
 ### 6.2 客户端缓存
@@ -270,14 +268,14 @@ function isFuzzyMatch(query, target) {
 // 使用LocalStorage缓存最近10次搜索
 const SEARCH_CACHE_KEY = 'zhensuo_search_cache';
 
-function getCachedResults(query) {
+function getCachedSearchResponse(query) {
   const cache = JSON.parse(localStorage.getItem(SEARCH_CACHE_KEY) || '{}');
   return cache[normalizeQuery(query)] || null;
 }
 
-function setCachedResults(query, results) {
+function setCachedSearchResponse(query, response) {
   const cache = JSON.parse(localStorage.getItem(SEARCH_CACHE_KEY) || '{}');
-  cache[normalizeQuery(query)] = results;
+  cache[normalizeQuery(query)] = response;
 
   // 保持最多10条缓存
   const keys = Object.keys(cache);
@@ -333,25 +331,26 @@ function checkRateLimit() {
 ```javascript
 describe('Search Trigger Lexicon', () => {
   test('应匹配"3楼"的所有变体', () => {
-    expect(search('3楼')).toContain('CL-ARCH-RSP-PHX-01');
-    expect(search('三楼')).toContain('CL-ARCH-RSP-PHX-01');
-    expect(search('3F')).toContain('CL-ARCH-RSP-PHX-01');
+    expect(search('3楼').matchedPageId).toBe('CL-ARCH-RSP-PHX-01');
+    expect(search('三楼').matchedPageId).toBe('CL-ARCH-RSP-PHX-01');
+    expect(search('3F').matchedPageId).toBe('CL-ARCH-RSP-PHX-01');
   });
 
   test('应在TM层隔离其他层级结果', () => {
-    const results = search('凤凰', 'TM');
-    expect(results.every(r => r.layer === 'TM')).toBe(true);
+    const response = search('凤凰', 'TM');
+    expect(response.matchedPageId === null || response.matchedPageId.startsWith('TM-')).toBe(true);
   });
 
   test('应对未形成稳定投影的软门返回受限预览', () => {
-    const result = search('B2专区', 'OA', { fragments: [] });
-    expect(result.requires_condition).toBe(true);
-    expect(result.preview_text).toContain('████');
+    const response = search('B2专区', 'OA', { fragments: [] });
+    expect(response.projectionLevel).toBe('RESTRICTED');
+    expect(response.previewText).toContain('████');
   });
 
   test('应阻止直接搜索B2专区', () => {
-    const results = search('B2专区', 'CL', { flags: [] });
-    expect(results).toEqual([]);
+    const response = search('B2专区', 'CL', { flags: [] });
+    expect(response.matchedPageId).toBeNull();
+    expect(response.feedbackCode).toBe('ERR-NO-HIT');
   });
 });
 ```

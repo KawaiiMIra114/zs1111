@@ -16,6 +16,10 @@
 - 文档声称已生成某 json/csv/manifest，但物理文件不存在
 - 终局失败反馈仍出现“投影不足/未形成稳定投影”旧口径
 - `FIX_APPLIED` 与 `CLOSED` 被混用
+- 七碎片完整后仍被写作“结构接近闭合”或“静默节点未响应”
+- TM玩家可见正文暴露 `x/7` 或“已响应节点：数字”式进度
+- 搜索兼容规范泄露 `hidden_results_count`、`total_count` 或默认 `results[]`
+- Batch 1 Page Bible 可见标签偏离 `page_id_visible_label_ssot.md`
 
 ---
 
@@ -39,6 +43,22 @@
 
 ### LINT-006 终局失败语义
 - TM / API / gate spec 中不得把 C 路失败写成“投影不足”“未形成稳定投影”“level required”
+
+### LINT-010 七碎片闭合态
+- 七碎片完整、`fragment_count == 7` 或 `isChainComplete == true` 后只能显示“结构闭合 / 七个节点均可响应”
+- 禁止在完成态附近出现“结构接近闭合”“仍有一个静默节点未响应”
+
+### LINT-011 TM去进度化
+- TM玩家可见正文不得出现 `x/7`、`已响应节点：数字` 或等价计数式进度
+- 禁用示例、禁止用语列表和内部规则说明可豁免
+
+### LINT-012 搜索响应边界
+- 默认搜索响应必须是单一 canonical record
+- 禁止默认返回 `results[]`、`total_count`、`hidden_results_count`
+- 仅 RTB Bible 显式批准的 result cluster 可使用列表结构
+
+### LINT-013 SSOT标签一致性
+- Page Bible 中的 Page ID 与 Visible Label 必须与 `page_id_visible_label_ssot.md` 完全一致
 
 ---
 

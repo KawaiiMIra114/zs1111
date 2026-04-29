@@ -71,7 +71,7 @@
 | 无任何命中 | 返回 empty state + 建议相近词 | `empty_state_design_v1.md` |
 | 仅命中冻结/历史词 | 返回 legacy warning，不回流为现役真源 | `error_handling_protocol_v1.md` |
 | 命中高权限词但条件不足 | 返回 restricted feedback，不泄露正文 | `error_handling_protocol_v1.md` |
-| 多结果分数接近 | 返回结果列表并标明“更相关线索” | `progress_visualization_v1.md` |
+| 多结果分数接近 | 默认返回单一 canonical record；仅 RTB 批准的 result cluster 可返回列表并标明 primary/related | `retrieval_trigger_boundary_bible_v_1.md` |
 | 输入含错别字 | 允许别名/模糊修正，但记录 telemetry | `72e23f7a-1d24-4960-9db1-ffb2b8655c98_fe6d6ee7-152f-474e-a5a4-def5ea87ea45_error_handling_mechanism.md` |
 
 ---

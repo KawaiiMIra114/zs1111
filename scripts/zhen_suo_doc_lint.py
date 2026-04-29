@@ -132,6 +132,49 @@ for manifest_name, count_field in [
     except Exception as e:
         add('LINT-009', UPLOADS / manifest_name, f'parse error: {e}')
 
+# LINT-010: seven-fragment completion must be structure-complete, not near-complete.
+for name in ['fragment_collection_chain_v1.md', 'data_flow_diagrams_v1.md']:
+    text = texts.get(name, '')
+    if re.search(r'七碎片完整[\s\S]{0,160}结构接近闭合', text):
+        add('LINT-010', UPLOADS / name, 'seven-fragment completion still described as near-complete')
+    if re.search(r'收集总数\s*==\s*7[\s\S]{0,180}(结构接近闭合|静默节点未响应)', text):
+        add('LINT-010', UPLOADS / name, 'fragment_count == 7 flow is not structure-complete')
+
+# LINT-011: TM player-visible copy must not expose count-like progress.
+tm_copy = '6dccc010-cdb3-4a3b-adbc-912384e2569f_zhen_suo_phase_4_tm_copywriting_v1.md'
+for idx, line in enumerate(texts.get(tm_copy, '').splitlines(), start=1):
+    if any(marker in line for marker in allowed_context):
+        continue
+    if re.search(r'\b\d+\s*/\s*7\b', line) or re.search(r'已响应节点：\s*\d+', line):
+        add('LINT-011', f'{UPLOADS / tm_copy}:{idx}', 'TM visible copy exposes count-like progress')
+
+# LINT-012: compatibility search spec must not define default result arrays or hidden counts.
+search_spec = 'search_trigger_lexicon_boundary_v1.md'
+for idx, line in enumerate(texts.get(search_spec, '').splitlines(), start=1):
+    normalized = line.replace(' ', '')
+    if '不返回' in line or '不得返回' in line:
+        continue
+    if '"results":[' in normalized or 'hidden_results_count' in line or '"total_count"' in line:
+        add('LINT-012', f'{UPLOADS / search_spec}:{idx}', 'search spec leaks list/count response shape outside approved clusters')
+
+# LINT-013: Batch 1 visible labels must match SSOT for known CL pages.
+batch1 = '7d7e1ba0-264e-4d30-8cd3-26a1199aa14f_ccb96ce4-f6fc-4a84-96c7-54afddab78c5_zhen_suo_page_bible_v_2_batch_1.md'
+required_labels = {
+    'CL-HOME-01': '官网 · 首页',
+    'CL-TEAM-INDEX-01': '专家团队 · 索引页',
+    'CL-REV-INDEX-01': '患者评价 · 列表页',
+    'CL-NEWS-INDEX-01': '新闻动态 · 列表页',
+    'CL-ART-INDEX-01': '专家专栏 · 列表页',
+    'CL-ARCH-01': '档案查询 · 输入页',
+    'CL-ARCH-RSP-PHX-01': '查询结果 · PHX-ALPHA（凤凰）',
+    'CL-FAQ-09': '常见问题 09/09 · 有没有患者交流渠道？',
+    'CL-HOME-FOOTER-01': '首页页脚 · Meridian Life Sciences',
+}
+batch_text = texts.get(batch1, '')
+for page_id, label in required_labels.items():
+    if not re.search(rf'{re.escape(page_id)}\s+### Visible Label\s+{re.escape(label)}', batch_text):
+        add('LINT-013', UPLOADS / batch1, f'visible label mismatch for {page_id}')
+
 result = {
     'status': 'PASS' if not errors else 'FAIL',
     'error_count': len(errors),

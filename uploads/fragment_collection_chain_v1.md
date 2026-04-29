@@ -55,7 +55,7 @@
     ↓
 [七碎片完整]
     ↓
-TM-COND-01 显示"结构接近闭合"
+TM-COND-01 显示"结构闭合 / 七个节点均可响应"
     ↓
 TM-EXEC-01 解锁方案C (输入 TaiYiJiuKu)
 ```
@@ -341,8 +341,8 @@ function validateFragmentCollection(state: FragmentState): boolean {
   但仍有断裂带将它们彼此隔绝。
   你能感觉到——它们在等待彼此。
   
-  你还未听到机房的哀嚎。        ← 暗示FR/SA层痛苦证据
-  你还未读懂虚无的指针。        ← 暗示OA层DNR异常
+  仍有节点未应答。
+  回到那些曾经只显示表层结果的入口。
   有些碎片仍沉默于矩阵深处。
 
 > 节点响应不足

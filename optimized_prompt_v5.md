@@ -22,17 +22,17 @@
 
 本项目采用**UUID前缀命名**。注册表(`core_document_manifest.json` / `archive_document_manifest.json`)中`logical_name`字段即为**实际文件名**。
 
-- 文件位于 `uploads/` 根目录（活跃核心文档，75份）或 `uploads/_archive/` 子目录（归档/历史文档）
-- 所有文档路径可通过 `document_registry_v2.json`（总表，120条目）查询
-- `core_document_manifest.json` = 活跃核心清单（75份）
-- `archive_document_manifest.json` = 归档/废弃清单（45份）
-- 归档文件中27份物理位于`uploads/_archive/`而非`uploads/`根目录，注册表中已正确记录
+- 文件位于 `uploads/` 根目录（活跃核心文档与部分 legacy_frozen 文档）或 `uploads/_archive/` 子目录（物理归档/历史文档）
+- 所有文档路径可通过 `document_registry_v2.json`（总表，123条目）查询
+- `core_document_manifest.json` = 活跃核心清单（77份）
+- `archive_document_manifest.json` = 归档/废弃/冻结清单（46份）
+- 归档清单中29份物理位于`uploads/_archive/`，17份 legacy_frozen 文档仍物理保留在`uploads/`根目录，注册表中已正确记录
 
 ### 📊 当前文档规模
 
-- 总注册条目：120（核心75 + 归档45）
-- 核心文档物理状态：75/75 均在 `uploads/` 根目录，status="present"
-- 归档文档物理状态：27/45 在 `uploads/_archive/`，18/45 已物理删除（status应标记为missing）
+- 总注册条目：123（核心77 + 归档46）
+- 核心文档物理状态：77/77 均在 `uploads/` 根目录，status="present"
+- 归档文档物理状态：46/46 均为 status="present"；其中29份在`uploads/_archive/`，17份 legacy_frozen 保留在`uploads/`根目录
 - 孤儿文件：0（无脱离注册表的文件）
 
 ---
@@ -79,11 +79,13 @@
 | Phase 1 | `phase_1_sr_copywriting_v1.md`<br>`phase_1_cl_subpages_copywriting_v1.md` | SR/CL | 诊所层基调、搜索触发、初始认知建立 |
 | Phase 2 | `phase_2_fr_full_copywriting_v1.md` | FR | 论坛口语化、玩家生成内容真实性、社区氛围 |
 | Phase 3 | `phase_3_ad_sa_copywriting_v1.md` | AD/SA | 管理系统异常感、影子档案的真相浮现 |
-| Phase 4 | `phase_4_oa_copywriting_v1.md`<br>`phase_4_oa_supplement_b2_dnr.md`<br>`phase_4_tm_copywriting_v1.md` | OA/TM | 伪装剥落、道教浓度激增、终局选择 |
-| Phase 5 | **⚠️ 缺失** — 无活跃Phase 5文案 | — | 原`phase_5_copywriting_v1.DEPRECATED`已废弃，新版未产出 |
+| Phase 4 | `phase_4_oa_copywriting_v1.md`<br>`phase_4_tm_copywriting_v1.md` | OA/TM | 伪装剥落、道教浓度激增、终局选择 |
+| Phase 5 | `phase_5_closure_copywriting_v1.md` | 综合收束 | 多线索汇聚、碎片闭合、结局分支前置确认 |
 | Phase 6 | `phase_6_polish_copywriting_v1.md` | 全局润色 | 术语统一、语气微调、节奏优化 |
 
-**⚠️ Phase 5文档缺失**：当前无活跃的Phase 5（综合收束）文案。`phase_5_copywriting_v_1.md.DEPRECATED`位于归档目录，不得作为审查依据。此为已知缺口，审查时应评估其对多线索汇聚和结局分支逻辑的影响。
+**Phase 5状态确认**：`phase_5_closure_copywriting_v1.md`为活跃综合收束文案，必须作为L2审查依据。旧`phase_5_copywriting_v_1.md.DEPRECATED`仅为归档历史参考，不得覆盖现役Phase 5 Closure。
+
+**Phase 4补充状态确认**：`phase_4_oa_supplement_b2_dnr.md`为 legacy_frozen / present，仅作历史参考；现役OA文案以`phase_4_oa_copywriting_v1.md`为准。
 
 **已废弃的Phase文案**（位于`uploads/_archive/`，不得作为审查依据）：
 - `phase_1_copywriting_v_1.md.DEPRECATED`
@@ -126,7 +128,7 @@
 ### 维度一：叙事一致性(Narrative Consistency) ⭐⭐⭐⭐⭐
 
 #### 1.1 玩家思维链验证(最高优先级)
-**线性流程追踪**(Phase 1→4→6，**跳过Phase 5**：当前缺失)：
+**线性流程追踪**(Phase 1→2→3→4→5→6)：
 - **预期认知**：玩家基于前置页面应知道什么？
 - **实际供给**：当前页面提供什么新信息？
 - **缺口检测**：是否存在推理所需的前置知识缺失？
@@ -176,7 +178,7 @@
 - **边界情况处理**：玩家清空缓存/更换设备/多账号登录时，门控状态是否正确持久化？
 
 **⚠️ 重要提醒**：
-- `zhen_suo_gate_logic_specification_v1.md` **物理不存在**（不在uploads/或_archive/中），审查时不应引用
+- `zhen_suo_gate_logic_specification_v1.md` 物理存在但为 `legacy_frozen`，仅可作为历史参考，不作为现役规范
 - `gate_logic_spec_v1.md` 存在但已冻结为历史参考，不作为现役规范
 - 所有门控定义以`zhen_suo_unified_gate_projection_spec_v2.md`为准
 
@@ -222,7 +224,7 @@
 
 | 等级 | 定义 | 典型示例 | 修复时限 |
 |------|------|---------|---------|
-| **P0阻断致命** | 导致无法通关/核心逻辑矛盾/严重剧透/技术不可实现/关键文档缺失 | 碎片链死循环；TM层缺少结局C的触发条件；Phase 5文案缺失导致多线索汇聚无据可查 | **立即修复**(24h内) |
+| **P0阻断致命** | 导致无法通关/核心逻辑矛盾/严重剧透/技术不可实现/关键文档缺失 | 碎片链死循环；TM层缺少结局C的触发条件；关键收束文案缺失导致多线索汇聚无据可查 | **立即修复**(24h内) |
 | **P1体验严重** | 严重OOC/信息缺口致卡关/跳关割裂/视觉规范重大违背 | 缺前置知识但未提供；SR层出现道教符号；移动端触摸热区<44px | **优先修复**(3天内) |
 | **P2规范优化** | SSOT标签不匹配/术语不统一/悬空引用/次要技术债务 | 页面标题与SSOT不符；引用不存在Page ID；错误码未映射 | **迭代修复**(下个Sprint) |
 | **P3建议改进** | 错别字/标点/轻微节奏调整/主观风格建议/性能微优化 | 描述可更简洁；个别错字；动效帧率可从60fps降至30fps | **酌情修复**(backlog) |
@@ -283,13 +285,13 @@
 ## 【执行指令】
 
 ### Step 0: 文档完整性预检
-1. **扫描全部文件**：通过`core_document_manifest.json`（75份）确认活跃文档均在`uploads/`根目录。
+1. **扫描全部文件**：通过`core_document_manifest.json`（77份）确认活跃文档均在`uploads/`根目录且 status="present"。
 2. **过滤归档文件**：`uploads/_archive/`中的文档仅作历史参考，不作为活跃审查依据。所有`.DEPRECATED`后缀文件自动忽略。
-3. **标记缺失文档**：归档清单中有18份文件已物理删除（不在`uploads/_archive/`中），应标记为missing。
+3. **确认归档状态**：归档清单46份均为 present；29份物理位于`uploads/_archive/`，17份 legacy_frozen 仍位于`uploads/`根目录。不要把 legacy_frozen / present 误判为 missing。
 4. **确认SSOT有效性**：
    - 门控规范以`zhen_suo_unified_gate_projection_spec_v2.md`为准（ACTIVE）
    - `gate_logic_spec_v1.md`已冻结（legacy）
-   - `zhen_suo_gate_logic_specification_v1.md`**不存在**，不应引用
+   - `zhen_suo_gate_logic_specification_v1.md`物理存在但已冻结（legacy_frozen），不应作为现役规范引用
 
 ### Step 1: 建立审查标尺
 1. **完整阅读L1核心设定文档**（见上方L1层18份清单），内化为审查准绳。
@@ -297,7 +299,7 @@
 3. **提取关键规则**：从SSOT、Daoist Visual Bible、RTB Bible中提取硬性指标。
 
 ### Step 2: 分层扫描
-1. **L2文案层扫描**：逐幕检查Phase 1-4和Phase 6文案，标记与L1矛盾处。**注意Phase 5缺失**。
+1. **L2文案层扫描**：逐幕检查Phase 1-6文案，必须纳入`phase_5_closure_copywriting_v1.md`，标记与L1矛盾处。
 2. **L3技术层扫描**：验证门控逻辑/数据结构/API定义的技术可行性及与L2的对齐度。
 
 ### Step 3: 交叉验证

@@ -157,7 +157,7 @@ Batch 1 只服务两个问题：
 | 属性维度 | Page Bible 值 | IA Master Table 值 | 一致性检查 |
 |----------|---------------|-------------------|------------|
 | Page ID | CL-ARCH-RSP-PHX-01 | CL-ARCH-RSP-PHX-01 | ✓ 一致 |
-| Visible Label | 查询结果 · PHX-ALPHA | 查询结果 · PHX-ALPHA | ✓ 一致 |
+| Visible Label | 查询结果 · PHX-ALPHA（凤凰） | 查询结果 · PHX-ALPHA（凤凰） | ✓ 一致 |
 | Tier | 中层 | - | 映射至 Gate Type |
 | Gate Type | - | 软门 | 由中层映射 |
 | 页面职责 | 把 PHX-ALPHA 从"看不懂的缩写"变成"系统内部标签" | PHX-ALPHA 是诊所内部特殊处理序列标记 | ✓ 语义一致 |
@@ -532,7 +532,7 @@ SR-CLM-01
 CL-HOME-01
 
 ### Visible Label
-官网首页
+官网 · 首页
 
 ### Layer
 官网
@@ -569,7 +569,7 @@ CL-HOME-01
 CL-TEAM-INDEX-01
 
 ### Visible Label
-专家团队
+专家团队 · 索引页
 
 ### Layer
 官网
@@ -671,7 +671,7 @@ CL-TEAM-LD-01
 CL-REV-INDEX-01
 
 ### Visible Label
-患者评价
+患者评价 · 列表页
 
 ### Layer
 官网
@@ -741,7 +741,7 @@ CL-REV-17
 CL-NEWS-INDEX-01
 
 ### Visible Label
-新闻动态
+新闻动态 · 列表页
 
 ### Layer
 官网
@@ -808,7 +808,7 @@ CL-NEWS-CRASH-01
 CL-ART-INDEX-01
 
 ### Visible Label
-专家专栏
+专家专栏 · 列表页
 
 ### Layer
 官网
@@ -978,7 +978,7 @@ CL-ART-04
 CL-ARCH-01
 
 ### Visible Label
-档案查询
+档案查询 · 输入页
 
 ### Layer
 官网
@@ -1079,7 +1079,7 @@ CL-ARCH-RSP-LX-01
 CL-ARCH-RSP-PHX-01
 
 ### Visible Label
-查询结果 · PHX-ALPHA
+查询结果 · PHX-ALPHA（凤凰）
 
 ### Layer
 官网查询结果
@@ -1114,7 +1114,7 @@ CL-ARCH-RSP-PHX-01
 CL-FAQ-09
 
 ### Visible Label
-FAQ 09/09 · 有没有患者交流渠道？
+常见问题 09/09 · 有没有患者交流渠道？
 
 ### Layer
 官网
@@ -1183,7 +1183,7 @@ CL-SRC-01
 CL-HOME-FOOTER-01
 
 ### Visible Label
-页脚 · Meridian Life Sciences
+首页页脚 · Meridian Life Sciences
 
 ### Layer
 官网边缘信息
@@ -1221,28 +1221,28 @@ CL-HOME-FOOTER-01
 | SR-PHT-03 | 搜索记录 · 照片 · 诊所宣传页 | 中层 |
 | SR-PHT-06 | 搜索记录 · 照片 · 最后一条消息 | 中层 |
 | SR-CLM-01 | 搜索记录 · 门诊单扫描件 | 浅层 |
-| CL-HOME-01 | 官网首页 | 浅层 |
+| CL-HOME-01 | 官网 · 首页 | 浅层 |
 | CL-ABOUT-01 | 关于我们 | 浅层 |
-| CL-TEAM-INDEX-01 | 专家团队 | 中层 |
+| CL-TEAM-INDEX-01 | 专家团队 · 索引页 | 中层 |
 | CL-TEAM-ZH-01 | 钟长明 | 中层 |
 | CL-TEAM-LD-01 | 林德坤 | 中层 |
-| CL-REV-INDEX-01 | 患者评价 | 浅层 |
+| CL-REV-INDEX-01 | 患者评价 · 列表页 | 浅层 |
 | CL-REV-17 | 评价 17/24 · gh_0314_lx | 中层 |
-| CL-NEWS-INDEX-01 | 新闻动态 | 中层 |
+| CL-NEWS-INDEX-01 | 新闻动态 · 列表页 | 中层 |
 | CL-NEWS-CRASH-01 | 新闻 04/07 · 安宁路事故 | 深层 |
-| CL-ART-INDEX-01 | 专家专栏 | 中层 |
+| CL-ART-INDEX-01 | 专家专栏 · 列表页 | 中层 |
 | CL-ART-01 | 文章 01/04 · 深度睡眠的科学 | 深层 |
 | CL-ART-02 | 文章 02/04 | 深层 |
 | CL-ART-03 | 文章 03/04 · DNR 疗法临床疗效报告 | 深层 |
 | CL-ART-04 | 文章 04/04 | 深层 |
-| CL-ARCH-01 | 档案查询 | 浅层 |
+| CL-ARCH-01 | 档案查询 · 输入页 | 浅层 |
 | CL-ARCH-RSP-NAME-01 | 查询结果 · 林晓 | 浅层 |
 | CL-ARCH-RSP-LX-01 | 查询结果 · LX-044-YIN | 浅层 |
-| CL-ARCH-RSP-PHX-01 | 查询结果 · PHX-ALPHA | 中层 |
-| CL-FAQ-09 | FAQ 09/09 · 交流渠道 | 浅层 |
+| CL-ARCH-RSP-PHX-01 | 查询结果 · PHX-ALPHA（凤凰） | 中层 |
+| CL-FAQ-09 | 常见问题 09/09 · 有没有患者交流渠道？ | 浅层 |
 | CL-SRC-01 | 页面源码 · 维护注释 | 彩蛋层 |
 | CL-FRAG-01 | 碎片 VI/VII · PHX-ALPHA 残留 | 扩张 |
-| CL-HOME-FOOTER-01 | 页脚 · Meridian | 彩蛋层 |
+| CL-HOME-FOOTER-01 | 首页页脚 · Meridian Life Sciences | 彩蛋层 |
 
 ---
 

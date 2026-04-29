@@ -31,7 +31,7 @@
 | Defect ID | 主题 | 现状 | 证据文件 | 下一步关闭条件 |
 |---|---|---|---|---|
 | `REG-001` | legacy registry 错配与重复分层 | `VERIFIED` | `active_document_registry_v1.md`, `document_registry_v2.md`, `document_registry_v2.json`, `document_registry_v2.csv`, `core_document_manifest.json` | 新增 L3 实体已入 registry/manifests，待 lint 后可闭环 |
-| `REG-002` | `Phase 5 Closure` 误标现役 | `VERIFIED` | `document_registry_v2.md`, `active_document_registry_validation_report_v1.md` | 从所有现役入口剔除并在 registry/manifests 中保持 missing/legacy 状态 |
+| `REG-002` | `Phase 5 Closure` 现役状态确认 | `VERIFIED_CLOSED` | `phase_5_closure_copywriting_v1.md`, `core_document_manifest.json`, `document_registry_v2.json` | Phase 5 Closure 已作为活跃收束文案纳入 registry/manifests；旧版 Phase 5 废弃稿仅保持归档历史参考，不得覆盖现役 Phase 5 Closure |
 | `GATE-001` | Gate 语义仍混用软/硬/权限式表述 | `VERIFIED` | `zhen_suo_unified_gate_projection_spec_v2.md`, `database_schema_v1.md`, `api_endpoint_definitions_v1.md` | 已统一为 gate/access/projection/structure 语言；DB/API 口径一致，lint PASS | 
 | `GATE-002` | OA-B2-01 / OA-DNR-01 软门未并回主规范 | `VERIFIED` | `zhen_suo_unified_gate_projection_spec_v2.md`, `database_schema_v1.md`, `api_endpoint_definitions_v1.md` | OA-B2-01 / OA-DNR-01 已并回 unified gate spec，且 DB/API 已同步统一门定义；lint PASS |
 | `TERM-001` | 术语真义分散、口径漂移 | `VERIFIED` | `zhen_suo_term_truth_glossary_v1.md`, `zhen_suo_content_production_master_sheet_v_1.md`, `zhen_suo_full_chain_validation_report_v1.md` | 术语真义表已建立，并被生产总表与 QA 文档显式引用为权威基准 |
