@@ -37,8 +37,8 @@
 {
   "code": "ERR-NO-HIT",
   "ui": "empty_state",
-  "message": "未找到对应记录。可尝试更具体的术语或查看现有模块入口。",
-  "suggestions": ["JiuKu", "节点示意", "凤凰"]
+  "message": "未找到对应记录。请回到已打开页面，使用更具体的对象词。",
+  "suggestions": []
 }
 ```
 
@@ -49,7 +49,7 @@
   "code": "ERR-BLOCKED-CONTEXT",
   "ui": "restricted_feedback",
   "message": "当前检索结果不足以在现有上下文中形成稳定命中。",
-  "hint": "建议先阅读 OA-MNT-01 / OA-IMG-01 / OA-NOTE-01 中任一关联记录。"
+  "hint": "建议回到已打开页面，补充对象语境。"
 }
 ```
 
@@ -72,7 +72,7 @@
 |---|---|---|
 | 无命中 | `empty_state_design_v1.md` | 负责零结果态视觉与建议词 |
 | 超时 / 重试中 | `loading_state_spec_v1.md` | 负责 loading / retry / timeout 展示 |
-| 多阶段解锁进度 | `progress_visualization_v1.md` | 负责受限态到展开态的进度反馈 |
+| 结构状态反馈 | `progress_visualization_v1.md` | 负责受限态到展开态的去游戏化结构反馈 |
 | 详细分流与记录 | `72e23f7a-1d24-4960-9db1-ffb2b8655c98_fe6d6ee7-152f-474e-a5a4-def5ea87ea45_error_handling_mechanism.md` | 保留治理流程与工单口径 |
 
 ---
@@ -82,6 +82,7 @@
 - 终局类错误反馈必须“阻断正文但保留存在感”，不能直接说出隐藏答案
 - 历史文档命中时，必须显示冻结/废弃性质，禁止静默当作现役结果返回
 - 所有错误态都必须带 `code`，便于 QA 对表验证
+- 默认错误建议不得暴露 `JiuKu`、`TaiYiJiuKu`、`节点示意`、`凤凰`、`OA-NOTE-01` 等玩家尚未自行发现的深层词或 Page ID
 - 搜索与门控层的错误分流优先级：
   1. `ERR-SYS-TIMEOUT` / `ERR-SYS-UNKNOWN`
   2. `ERR-LEGACY-ROUTE`

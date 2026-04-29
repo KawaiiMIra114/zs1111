@@ -4,7 +4,7 @@
 **对应 SSOT**: `search_trigger_map_v1.md`, `zhen_suo_unified_gate_projection_spec_v2.md`, `error_handling_protocol_v1.md`
 **关联文档**: `rtb_bible_supplement_v1.1.md`, `api_endpoint_definitions_v1.md`, `information_architecture_master_table_*.md`
 **创建日期**: 2026-04-09
-**状态**: active / compatibility appendix
+**状态**: active / algorithm appendix（不承载权威触发映射）
 
 ---
 
@@ -43,7 +43,7 @@ Content-Type: application/json
   "matchedPageId": "CL-ARCH-RSP-PHX-01",
   "visibleLabel": "查询结果 · PHX-ALPHA（凤凰）",
   "projectionLevel": "PUBLIC",
-  "feedbackCode": "SEARCH_MATCH_PUBLIC",
+  "feedbackCode": "NONE",
   "match": {
     "queryNormalized": "凤凰",
     "matchType": "exact",
@@ -60,17 +60,15 @@ Content-Type: application/json
 
 ### 3.1 一级触发词（核心真相类）
 
-这些词汇直接关联主线剧情，必须在多个层级中返回相关结果。
+本节仅保留算法分类示例，不再维护跨层页面映射。任何“触发词 -> 页面”的权威关系必须读取 `search_trigger_map_v1.md`。下表只展示当前允许的规范形态，禁止恢复旧版多页全库召回。
 
 | 触发词 | 变体 | 命中页面 | 层级过滤 | 前置条件 |
 |--------|------|---------|---------|---------|
-| 3楼 | 三楼, 3F, third floor, san lou | CL-ARCH-RSP-PHX-01, FR-THD-GH-01, SA-README-01, OA-NOTE-01, TM-AFTER-B-01 | 无 | 无 |
-| 8023 | 八零二三, ba ling er san | FR-THD-8023-01, FR-SRH-8023-01, AD-TICKET-THD-01, SA-ROOT-01, SA-ARCH-8023-01 | 无 | 无 |
-| DST | dst, Deep Sleep Therapy, 深眠疗法 | CL-ART-01, CL-ART-04, CL-ARCH-RSP-NAME-01, SA-ARCH-GH-01, SA-ARCH-8023-01, OA-HUB-01, TM-HUB-01 | 无 | 无 |
-| gh0st_x | ghost_x, gh0st, ghost x | CL-REV-17, FR-THD-GH-01, FR-USR-GH-01, FR-SUP-01, AD-TICKET-GH-01, SA-ROOT-01, SA-README-01, SA-LINK-01, OA-B2-01, OA-LINK-EXEC-01, TM-AFTER-A-01 | 无 | 无 |
-| 凤凰 | phoenix, feng huang, PHX | CL-ARCH-RSP-PHX-01, FR-THD-FAM-01, FR-FAM-INDEX-01, SA-FRAG-01, OA-DNR-01, TM-AFTER-A-01, TM-AFTER-B-01 | 无 | 无 |
-| 林浩 | lin hao, LH-2024-001 | SR-WX-CLINIC-01, CL-ARCH-RSP-LX-01, FR-THD-FAM-01, SA-FRAG-01 | 无 | 无 |
-| 记忆清除 | 记忆模糊, memory wipe, 失忆 | SR-MAIL-02, CL-ART-04, CL-ARCH-RSP-LX-01, FR-THD-FAM-01, FR-FAM-INDEX-01, SA-FRAG-01, OA-DNR-01, TM-AFTER-A-01 | 无 | 无 |
+| 凤凰 | phoenix, feng huang, 凤皇 | CL-ARCH-RSP-PHX-01 | CL | 无；首次命中触发视觉通道 |
+| 8023 | 八零二三, ba ling er san | FR-SRH-8023-01 或 RTB批准的论坛结果簇 | FR | 仅论坛网状层可聚合 |
+| B2 节点负载 | B2, 节点负载 | OA-B2-01 | OA | Gate v2 受限投影规则 |
+| DNR 内部释义 | DNR, 内部释义 | OA-DNR-01 | OA | Gate v2 受限投影规则 |
+| TaiYiJiuKu | taiyi jiuku | TM-INPUT-01 执行提交判定 | TM | 仅 `EXECUTION_SUBMIT` 模式 |
 
 **实现示例**:
 ```javascript
@@ -109,25 +107,25 @@ if (normalizeQuery(query).includes('3楼') || normalizeQuery(query).includes('�
 
 ### 3.3 三级触发词（隐藏彩蛋类）
 
-这些词汇不会直接出现在任何可见文案中，需要玩家通过推理或外部线索获得。
+这些词汇不会通过默认空结果建议、自动补全或全库召回暴露。只有当词条已在 `search_trigger_map_v1.md` 或碎片链 SSOT 中冻结时，才允许作为隐藏触发词实现。
 
 | 触发词 | 来源提示 | 命中页面 | 解锁条件 |
 |--------|---------|---------|---------|
-| TaiYi | TM-C-01结局文本提及 | SA-ARCH-GH-01 | 已完成一次结局C |
-| Meridian | OA-PROC-01进程名中的root@meridian | CL-ARCH-RSP-NAME-01 | 无 |
-| eng_01 | OA-HR-01人员档案中的匿名工程师 | SA-README-01 | 已从OA-HR-01看到P004条目 |
-| B2专区 | OA-HUB-01导航菜单 | OA-B2-01 | 需从OA-HUB-01点击[DNR]链接，不可直接搜索到达 |
-| Level-5 | OA-HR-01权限等级 | OA-HR-01 | 无 |
+| `hash_zq_init` | SA 证据包残注 | SA-FRAG-01 | 无 |
+| `fswltz_brk` | 论坛口头禅压缩后的断裂后缀 | SA-FRAG-02 | 已读相关论坛/SA语境时权重提升 |
+| `zq_final_commit` | SA-README-01 底部编码串或等价残注 | SA-FRAG-07 | 仅版本 C 成功闭合 |
+| `lx_soul_dump` | CL 源码/解码线索 | CL-FRAG-01 | 允许直搜命中，但标记为高异常来源 |
+| `TaiYiJiuKu` | 七碎片闭合后的执行对象 | TM-INPUT-01 | 仅执行提交，不走普通搜索 |
 
 **反作弊措施**:
 ```javascript
-// 禁止直接搜索"B2专区"到达OA-B2-01
-if (query === 'B2专区' && !playerState.flags.includes('unlocked_from_oa_hub')) {
+// 禁止用隐藏词建议或旧权限词绕过现役 Gate v2
+if (query === 'Level-5' || query === 'B2专区') {
   return {
     matchedPageId: null,
     visibleLabel: null,
     projectionLevel: "PUBLIC",
-    feedbackCode: "ERR-NO-HIT"
+    feedbackCode: "ERR-LEGACY-ROUTE"
   };
 }
 ```

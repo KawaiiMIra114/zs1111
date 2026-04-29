@@ -57,6 +57,6 @@
 
 ## 四、技术实现建议 (Implementation Notes)
 
-- **CSS 变量控制**：使用 `--progress-state` 变量来控制 SVG 路径的描边长度和发光强度。
-- **LocalStorage 映射**：前端根据 `Fragment_Progress` 表中的布尔值数组，动态渲染 DOM 元素的类名（如 `.star-lit`, `.node-calibrated`）。
+- **CSS 变量控制**：使用 `--structure-state` 变量控制 SVG 路径的描边长度和发光强度，不向玩家暴露数值含义。
+- **LocalStorage 映射**：前端根据 `Structure_State` 的语义态渲染 DOM 类名（如 `.structure-partial`, `.structure-near-complete`, `.structure-complete`），不得把具体缺片清单写入可见 payload。
 - **防剧透设计**：在未达到特定阈值前，隐藏后续节点的占位符，避免玩家通过数格子推测总工作量。

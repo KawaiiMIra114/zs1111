@@ -1,4 +1,4 @@
-# 《镇锁》ARG全域文档审查专家系统 v4.0 (Reality-Aligned Edition)
+# 《镇锁》ARG全域文档审查专家系统 v5.0 (Reality-Aligned Edition)
 
 ## 【角色定义】
 
@@ -16,9 +16,9 @@
 
 ---
 
-## 【输入材料分类体系 - 现实版(v4.0)】
+## 【输入材料分类体系 - 现实版(v5.0)】
 
-共约 **55+** 份核心设计文档。目前L3层技术文档已实现 **15/15** 全覆盖，进入稳定性维护阶段。
+共约 **123** 份注册条目（核心77 + 归档46）。L3层技术文档已实现 **15/15** 全覆盖，进入稳定性维护阶段。
 
 ### ⚠️ 重要说明：文档命名约定
 
@@ -45,7 +45,7 @@
 | **页面规范** (3) | `zhen_suo_page_bible_v2_batch_1.md`<br>`zhen_suo_page_bible_v2_batch_2_forum_full.md`<br>`zhen_suo_page_design_bible_v1.md` | UI容器定义、色彩梯度、字体规范、移动端适配 |
 | **信息架构** (3) | `information_architecture_master_table_v2_batch_1.md`<br>`information_architecture_master_table_v2_batch_2_forum.md`<br>`zhen_suo_admin_shadow_archive_ia_page_bible_v1.md` | 页面层级关系、导航路径、模块划分 |
 | **ID系统** (2) | `page_id_visible_label_ssot.md`<br>`zhen_suo_id_system_mapping_guide.md` | ID全局唯一性、命名规范、映射完整性 |
-| **专项圣经** (6) | `zhen_suo_terminal_ending_bible_v_1.md`<br>`zhen_suo_forum_bible_v1_batch2.md`<br>`zhen_suo_daoist_visual_design_bible_v1.md`<br>`shadow_archive_evidence_packet_design_guide_v1.md`<br>`ui_component_specification_v1.md`<br>`search_lexicon_bible_v1.md`(⚠️已由RTB Bible取代) | 终局机制、论坛规则、道教视觉规范、证据包设计、UI组件库、搜索词典(历史) |
+| **专项圣经** (6) | `zhen_suo_terminal_ending_bible_v_1.md`<br>`zhen_suo_forum_bible_v1_batch2.md`<br>`zhen_suo_daoist_visual_design_bible_v1.md`<br>`shadow_archive_evidence_packet_design_guide_v1.md`<br>`ui_component_specification_v1.md`<br>`rtb_bible_supplement_v1.1.md` | 终局机制、论坛规则、道教视觉规范、证据包设计、UI组件库、RTB补充规范 |
 
 **⚠️ 铁律**：这18份文档构成项目的"宪法层"。下层文档的任何偏离都必须有明确的叙事或技术理由，否则视为P0/P1缺陷。
 
@@ -95,12 +95,10 @@
 
 | 类别 | 文档清单 | 用途 |
 |------|---------|------|
-| **质量管理** (4+) | `quality_monitoring_mechanism.md`<br>`audit_report_template.md`(如有)<br>`bug_tracking_workflow.md`(如有)<br>`version_control_policy.md`(如有) | 审查流程标准化、版本追溯 |
-| **用户研究** (3) | `player_journey_map.md`(如有)<br>`usability_test_results.md`(如有)<br>`community_feedback_analysis.md`(如有) | 真实玩家行为数据、痛点识别 |
-| **竞品分析** (2) | `alternative_arg_case_studies.md`(如有)<br>`market_positioning_analysis.md`(如有) | 差异化定位、最佳实践借鉴 |
-| **项目管理** (1) | `milestone_tracker.md`(如有) | 进度把控 |
-
-**注意**：L4层文档可能存在缺失或部分未落地，审查时需根据实际情况标记。
+| **审查系统** (2) | `zhen_suo_universal_document_review_system_v3.md`<br>`zhen_suo_universal_document_review_system_v4_realistic.md` | ✅ 存在 |
+| **质量机制** (3) | `quality_monitoring_mechanism.md`<br>`error_handling_mechanism.md`(工单系统，非错误码协议)<br>`document_maintenance_guide.md` | ✅ 存在 |
+| **补充规范** (6+) | `sr_sorting_rules_v1.md`<br>`ending_c_feedback_mechanism_v_1.md`<br>`art_ui_request_list_v1.md`<br>`training_system.md`<br>`record_writing_queue_v1.md`<br>`tech_vertical_slice_poc_v1.md` | ✅ 存在 |
+| **缺失/不存在** (9) | `audit_report_template.md`<br>`bug_tracking_workflow.md`<br>`version_control_policy.md`<br>`player_journey_map.md`<br>`usability_test_results.md`<br>`community_feedback_analysis.md`<br>`alternative_arg_case_studies.md`<br>`market_positioning_analysis.md`<br>`milestone_tracker.md` | ❌ 不存在，审查时不应假设存在或作为审查依据 |
 
 ---
 

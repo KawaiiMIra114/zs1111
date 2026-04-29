@@ -32,14 +32,14 @@ sequenceDiagram
 
 ---
 
-## 二、OA 层软门控逻辑流 (OA Soft-Gate Logic)
+## 二、OA 层受限投影门控流 (OA Restricted Projection Gate)
 
 ```mermaid
 flowchart TD
-    A[玩家尝试访问 OA-HUB-01] --> B{检查 Gate_State}
-    B -- 已解锁 --> C[正常显示 OA 仪表盘]
-    B -- 未形成稳定投影 --> D{校验解锁条件}
-    D -- 碎片数 >= 3 --> E[解锁并记录日志]
+    A[玩家尝试访问 OA-B2-01 / OA-DNR-01] --> B{检查 Gate_State}
+    B -- OPEN + EVIDENCE --> C[显示完整证据投影]
+    B -- RESTRICTED --> D{校验 Gate v2 条件}
+    D -- fragment_count >= 3 --> E[升为 OPEN + EVIDENCE]
     D -- SA 层已完成 --> E
     D -- 阅读 MNT 且搜索过 Exec --> E
     D -- 均不满足 --> F[返回 RESTRICTED_PROJECTION 反馈]
@@ -56,18 +56,25 @@ flowchart TD
 ## 三、TM 层终局校验流 (TM Endgame Validation)
 
 ```mermaid
-flowchart LR
-    A[玩家访问 TM-COND-01] --> B[查询 Fragment_Progress]
-    B --> C{收集总数 == 7?}
+flowchart TD
+    A[玩家访问 TM-COND-01] --> B[读取 Structure_State]
+    B --> C{structure_integrity == COMPLETE?}
     C -- Yes --> D[显示: 结构闭合<br/>七个节点均可响应]
     C -- No --> E[显示: 结构未闭合<br/>节点响应不足]
-    D --> F[激活 TM-EXEC-01 输入框]
-    E --> G[禁用输入框或返回无效反馈]
+    D --> F[进入 TM-EXEC-01 阅读三方案边界]
+    E --> F
+    F --> G[进入 TM-INPUT-01]
+    G --> H{提交对象}
+    H -- 烈火 --> I[TM-A-01]
+    H -- 替换/上行 --> J[TM-B-01]
+    H -- TaiYiJiuKu + COMPLETE --> K[TM-C-01]
+    H -- TaiYiJiuKu + 非 COMPLETE --> L[STRUCTURE_INCOMPLETE]
 ```
 
 **注意**:
 - 即使收集了 7 个碎片，文案也不得显示“7/7”或“进度条”，只能显示结构闭合状态。
-- 只有当 `isChainComplete` 为真时，`TM-EXEC-01` 的提交接口才会接受 `TaiYiJiuKu` 这一终极指令。
+- `TM-INPUT-01` 是唯一执行提交面；`TM-EXEC-01` 只负责阅读三方案边界。
+- 结构未闭合只拒绝 `TaiYiJiuKu`，不得禁用 `烈火` 或 `替换/上行`。
 
 ---
 
@@ -75,12 +82,12 @@ flowchart LR
 
 ```mermaid
 graph TB
-    Input[玩家输入关键词] --> Match{匹配 Lexicon?}
+    Input[玩家输入关键词] --> Match{匹配 Trigger Map?}
     Match -- Yes --> CheckGate{门控是否开放?}
     Match -- No --> Default[显示默认无结果页]
     
     CheckGate -- Open --> ShowPage[展示目标页面]
-    CheckGate -- Locked --> RTB[触发检索边界反馈]
+    CheckGate -- Restricted --> RTB[触发检索边界反馈]
     
     RTB --> Feedback[返回受限投影文案<br/>如: '关键词过宽']
     

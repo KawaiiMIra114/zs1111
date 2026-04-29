@@ -120,8 +120,8 @@
   "matchedPageId": null,
   "projectionLevel": "PUBLIC",
   "feedbackCode": "ERR-NO-HIT",
-  "feedbackMessage": "未找到对应记录。可尝试更具体的术语或查看现有模块入口。",
-  "suggestions": ["JiuKu", "节点示意", "凤凰"]
+  "feedbackMessage": "未找到对应记录。请回到已打开页面，使用更具体的对象词。",
+  "suggestions": []
 }
 ```
 
@@ -146,9 +146,60 @@
 
 ---
 
-## 三、门控校验接口 (Gate Validation)
+## 三、执行提交接口 (Execution Submit)
 
-### 3.1 检查页面门控状态
+### 3.1 提交终局执行对象
+**Endpoint**: `POST /api/execution/submit`
+
+**Request Body**:
+```json
+{
+  "userId": "uuid-string",
+  "pageId": "TM-INPUT-01",
+  "executionObject": "TaiYiJiuKu"
+}
+```
+
+**Response (200 OK, 方案 A/B)**:
+```json
+{
+  "submissionStatus": "ACCEPTED",
+  "matchedPageId": "TM-A-01",
+  "projectionLevel": "EXECUTION",
+  "feedbackCode": "NONE",
+  "runtimeCode": null
+}
+```
+
+**Response (200 OK, 方案 C 结构未闭合)**:
+```json
+{
+  "submissionStatus": "REJECTED_STRUCTURE_INCOMPLETE",
+  "matchedPageId": null,
+  "projectionLevel": "EXECUTION",
+  "feedbackCode": "ERR-BLOCKED-ENDING",
+  "runtimeCode": "STRUCTURE_INCOMPLETE",
+  "feedbackMessage": "结构未闭合 / 节点响应不足。"
+}
+```
+
+**执行判定**:
+- `烈火` → `TM-A-01`
+- `替换` / `上行` → `TM-B-01`
+- `TaiYiJiuKu` 且 `structureIntegrity=COMPLETE` → `TM-C-01`
+- `TaiYiJiuKu` 且结构未闭合 → `ERR-BLOCKED-ENDING` + `runtimeCode=STRUCTURE_INCOMPLETE`
+- 其他输入 → `ERR-NO-HIT`，不得进入普通搜索召回
+
+**隔离约束**:
+- 仅 `TM-INPUT-01` 可调用本接口。
+- 本接口不得复用 `/api/search` 的排序、结果簇、模糊召回。
+- 结构不完整只拒绝 `TaiYiJiuKu`，不得禁用 `烈火` 或 `替换/上行`。
+
+---
+
+## 四、门控校验接口 (Gate Validation)
+
+### 4.1 检查页面门控状态
 **Endpoint**: `GET /api/gate/page/{user_id}/{page_id}`
 
 **Response (200 OK)**:
@@ -165,22 +216,26 @@
 }
 ```
 
-### 3.2 检查终局结构闭合状态
+### 4.2 检查终局结构闭合状态
 **Endpoint**: `GET /api/gate/structure/{user_id}`
 
 **Response (200 OK)**:
 ```json
 {
-  "fragmentCount": 6,
   "structureIntegrity": "NEAR_COMPLETE",
   "cRouteEligible": false,
-  "missingFragments": ["FRAG-07"]
+  "feedbackCode": "STRUCTURE_INCOMPLETE",
+  "hintTier": "near_complete"
 }
 ```
 
+**泄露约束**:
+- 面向客户端的响应不得返回 `fragmentCount`、`missingFragments` 或任何可推导“缺哪一片”的字段。
+- 具体缺片明细仅允许写入服务端 telemetry / QA 日志。
+
 ---
 
-## 四、通用错误码 (Global Error Codes)
+## 五、通用错误码 (Global Error Codes)
 
 | 错误码 | HTTP 状态 | 描述 |
 |--------|-----------|------|
@@ -202,17 +257,18 @@
 
 ---
 
-## 五、幂等性要求 (Idempotency)
+## 六、幂等性要求 (Idempotency)
 
 - `POST /api/state/fragment` 接口必须具备幂等性。如果玩家重复提交同一个碎片的收集请求，服务器应返回 `200 OK` 并告知“已收集”，而不是报错或重复插入数据。
 - **⚠️ 修复 P1-006**：已移除 `409 Conflict` 错误码定义，确保前后端重试逻辑一致。
 - `POST /api/search` 接口不要求幂等性，但必须保证在相同用户状态下，对同一关键词的搜索结果一致。
 - `POST /api/search` 与终局 `EXECUTION_SUBMIT` 语义必须隔离；`TM-INPUT-01` 的执行提交不得通过普通搜索接口伪装实现。
+- `POST /api/execution/submit` 在同一用户状态与同一 `executionObject` 下必须返回一致判定；A/B 不受 C 路结构完整性影响。
 - 玩家可见错误反馈统一使用 `error_handling_protocol_v1.md` 的 `ERR-*` 协议码；若需要保留 gate/runtime 内部语义，使用附加字段 `runtimeCode`。
 
 ---
 
-## 六、持久化与同步契约 (Persistence Contract)
+## 七、持久化与同步契约 (Persistence Contract)
 
 - **本地存储键名**: 统一使用 `zhensuo_fragment_state` 作为碎片键；结构与页面门控状态统一挂在 `zhensuo_runtime_state`。
 - **同步接口**: 统一使用 `POST /api/state/fragment` 进行碎片状态的云端同步；页面门控状态通过 `GET /api/gate/page/...` 与 `GET /api/gate/structure/...` 读取。

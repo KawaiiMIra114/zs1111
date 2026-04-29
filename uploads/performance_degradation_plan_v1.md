@@ -28,7 +28,7 @@
 
 ### 2.2 预加载 (Preloading)
 - **关键路径**: Phase 1 的 CL/SR 层核心文案和样式表必须通过 `<link rel="preload">` 优先加载。
-- **碎片预判**: 若玩家已收集 3 个碎片，后台静默预加载 TM 层的结局资源。
+- **终局资源**: 不得在早期按碎片数静默预加载带有 `TM`、`ending`、`TaiYiJiuKu`、`A/B/C` 等可读名称的资源包。需要预加载时只能使用不含剧情语义的 opaque chunk 名，并在进入 `TM-HUB-01` 后再加载结局专属媒体。
 
 ### 2.3 缓存策略 (Caching)
 - **Service Worker**: 实施“Cache First”策略。所有静态资源（HTML/CSS/JS/Images）一旦缓存，优先从本地读取。
